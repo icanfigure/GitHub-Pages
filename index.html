@@ -8,10 +8,10 @@
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; }
         body { font-family: "Microsoft YaHei", Arial, sans-serif; background: #f8f9fa; color: #333; line-height: 1.55; }
-        
+
         /* 头部信息 */
         .header { background: linear-gradient(135deg, #1e3c72, #2a5298); color: #fff; padding: 50px 20px 40px; }
-        .header-container { max-width: 900px; margin: 0 auto; }
+        .header-container { max-width: 980px; margin: 0 auto; }
         .profile-row { display: flex; align-items: center; gap: 30px; }
         .profile-avatar { width: 140px; height: 140px; border-radius: 50%; background: rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; font-size: 3rem; flex-shrink: 0; }
         .profile-info h1 { font-size: 2rem; margin-bottom: 8px; }
@@ -20,23 +20,28 @@
         .profile-contact span { display: flex; align-items: center; gap: 5px; }
         .profile-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
         .profile-tag { background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 15px; font-size: 0.85rem; }
-        
+
         /* 导航 */
         .nav { background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); padding: 12px 20px; position: sticky; top: 0; z-index: 100; }
-        .nav-links { display: flex; flex-wrap: wrap; gap: 10px; max-width: 900px; margin: 0 auto; list-style: none; }
+        .nav-links { display: flex; flex-wrap: wrap; gap: 10px; max-width: 980px; margin: 0 auto; list-style: none; }
         .nav-links a { color: #555; padding: 6px 14px; border-radius: 20px; text-decoration: none; font-size: 0.9rem; transition: all 0.3s; }
         .nav-links a:hover { background: #e8f4f8; color: #2980b9; }
-        
+
         /* 主内容区 */
-        .container { max-width: 900px; margin: 0 auto; padding: 26px 20px; }
-        
-        /* 通用区块样式 */
+        .container { max-width: 980px; margin: 0 auto; padding: 26px 20px; }
         .section { margin-bottom: 30px; }
         .section-title { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid #e0e0e0; }
-        .section-icon { width: 36px; height: 36px; background: #2980b9; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem; }
+        .section-icon { width: 36px; height: 36px; background: #2980b9; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; }
         .section-title h2 { font-size: 1.35rem; color: #1e3c72; }
-        
-        /* 时间线样式 */
+
+        /* 年度概览 */
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+        .stat-card { background: #fff; padding: 18px 14px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); text-align: center; border-top: 3px solid #2980b9; }
+        .stat-num { font-size: 1.8rem; font-weight: bold; color: #1e3c72; line-height: 1.2; }
+        .stat-label { font-size: 0.85rem; color: #666; margin-top: 6px; }
+        .stat-note { font-size: 0.8rem; color: #95a5a6; margin-top: 10px; text-align: center; }
+
+        /* 时间线 */
         .timeline { position: relative; padding-left: 30px; }
         .timeline::before { content: ''; position: absolute; left: 8px; top: 0; bottom: 0; width: 2px; background: #dfe6e9; }
         .timeline-item { position: relative; margin-bottom: 18px; }
@@ -48,40 +53,62 @@
         .timeline-desc { color: #555; font-size: 0.95rem; }
         .timeline-desc ul { margin-top: 6px; padding-left: 20px; }
         .timeline-desc li { margin: 3px 0; color: #666; }
-        
-        /* 技能标签 */
+
+        /* 卡片 */
+        .projects-grid, .feature-list { display: grid; gap: 12px; }
+        .project-card, .feature-card { background: #fff; padding: 15px 18px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); border-left: 4px solid #2980b9; }
+        .feature-card { border-left-color: #1e3c72; }
+        .project-header, .feature-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 6px; }
+        .project-title, .feature-title { font-weight: bold; color: #1e3c72; }
+        .project-category, .feature-cat { background: #e8f4f8; color: #2980b9; padding: 3px 10px; border-radius: 10px; font-size: 0.8rem; white-space: nowrap; }
+        .project-desc, .feature-desc { color: #666; font-size: 0.95rem; line-height: 1.55; }
+        .group-label { display: inline-block; background: #1e3c72; color: #fff; border-radius: 6px; padding: 3px 10px; font-size: 0.85rem; font-weight: bold; margin: 8px 0 2px; }
+
+        /* 项目台账筛选 */
+        .filter-bar { background: #fff; padding: 16px 18px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); margin-bottom: 14px; }
+        .filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+        .filter-row:last-child { margin-bottom: 0; }
+        .filter-label { font-size: 0.85rem; color: #636e72; font-weight: bold; min-width: 42px; }
+        .filter-btn { border: 1px solid #dfe6e9; background: #f8f9fa; color: #555; padding: 4px 12px; border-radius: 15px; font-size: 0.85rem; cursor: pointer; transition: all 0.2s; }
+        .filter-btn:hover { border-color: #2980b9; color: #2980b9; }
+        .filter-btn.active { background: #2980b9; border-color: #2980b9; color: #fff; }
+        .search-input { flex: 1; min-width: 180px; padding: 7px 12px; border: 1px solid #dfe6e9; border-radius: 6px; font-size: 0.9rem; outline: none; }
+        .search-input:focus { border-color: #2980b9; }
+        .ledger-meta { font-size: 0.85rem; color: #636e72; margin-bottom: 10px; }
+        .ledger-list { display: grid; gap: 8px; }
+        .ledger-item { background: #fff; padding: 12px 16px; border-radius: 6px; box-shadow: 0 1px 6px rgba(0,0,0,0.05); border-left: 3px solid #2980b9; }
+        .ledger-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 4px; }
+        .ledger-year { background: #1e3c72; color: #fff; font-size: 0.78rem; padding: 2px 8px; border-radius: 4px; }
+        .ledger-cat { background: #e8f4f8; color: #2980b9; font-size: 0.78rem; padding: 2px 8px; border-radius: 4px; }
+        .ledger-name { font-weight: bold; color: #1e3c72; font-size: 0.95rem; }
+        .ledger-desc { color: #666; font-size: 0.9rem; }
+        .empty-tip { background: #fff; padding: 24px; text-align: center; color: #95a5a6; border-radius: 6px; }
+
+        /* 述职 */
+        .review-box { background: #fff; padding: 18px 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+        .review-box h3 { color: #1e3c72; font-size: 1.05rem; margin: 14px 0 6px; }
+        .review-box h3:first-child { margin-top: 0; }
+        .review-box p, .review-box li { color: #666; font-size: 0.95rem; }
+        .review-box ul { padding-left: 20px; margin-top: 4px; }
+        .review-box li { margin: 4px 0; }
+
         .skills-grid { display: flex; flex-wrap: wrap; gap: 10px; }
         .skill-tag { background: #e8f4f8; color: #2980b9; padding: 6px 14px; border-radius: 20px; font-size: 0.9rem; }
-        
-        /* 项目卡片 */
-        .projects-grid { display: grid; gap: 12px; }
-        .project-card { background: #fff; padding: 15px 18px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); border-left: 4px solid #2980b9; }
-        .project-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
-        .project-title { font-weight: bold; color: #1e3c72; }
-        .project-category { background: #f0f0f0; color: #666; padding: 3px 10px; border-radius: 10px; font-size: 0.8rem; }
-        .project-desc { color: #666; font-size: 0.95rem; line-height: 1.55; }
-        
-        /* 论文/专利列表 */
         .pub-list { list-style: none; }
         .pub-item { background: #fff; padding: 13px 16px; margin-bottom: 8px; border-radius: 6px; box-shadow: 0 1px 6px rgba(0,0,0,0.05); }
         .pub-title { color: #1e3c72; margin-bottom: 2px; }
         .pub-meta { color: #666; font-size: 0.9rem; }
-        
-        /* 交流社群 */
         .community-box { background: #fff; padding: 22px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); text-align: center; }
         .community-icon { font-size: 3rem; margin-bottom: 10px; }
         .community-title { color: #1e3c72; margin-bottom: 8px; }
         .community-qr { font-size: 1.4rem; color: #2980b9; font-weight: bold; margin-bottom: 8px; }
-        
-        /* 页脚 */
         .footer { background: #2c3e50; color: rgba(255,255,255,0.8); padding: 25px 20px; text-align: center; font-size: 0.9rem; }
-        
-        /* 响应式 */
+
         @media (max-width: 600px) {
             .profile-row { flex-direction: column; text-align: center; }
             .profile-contact { justify-content: center; }
-            .timeline-header { flex-direction: column; gap: 4px; }
-            .project-header { flex-direction: column; gap: 8px; align-items: flex-start; }
+            .timeline-header, .project-header, .feature-head { flex-direction: column; gap: 4px; align-items: flex-start; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
         }
     </style>
 </head>
@@ -93,7 +120,7 @@
                 <div class="profile-avatar">👤</div>
                 <div class="profile-info">
                     <h1>孙智道</h1>
-                    <div class="profile-title">工程师 · 试验工程师 · PLAXIS 3DM工程师</div>
+                    <div class="profile-title">工程师 · 桥梁设计 / 涉铁安全评估 / 有限元分析</div>
                     <div class="profile-contact">
                         <span>📍 中铁工程设计咨询集团有限公司 · 桥梁院</span>
                         <span>📧 sunzhidao@hotmail.com</span>
@@ -103,7 +130,8 @@
                         <span class="profile-tag">桥梁工程</span>
                         <span class="profile-tag">涉铁安评</span>
                         <span class="profile-tag">有限元分析</span>
-                        <span class="profile-tag">PLAXIS</span>
+                        <span class="profile-tag">PLAXIS 3D</span>
+                        <span class="profile-tag">MIDAS / ABAQUS</span>
                         <span class="profile-tag">检测工程师</span>
                         <span class="profile-tag">MIDAS磐石计划银奖</span>
                     </div>
@@ -115,9 +143,12 @@
     <!-- 导航 -->
     <nav class="nav">
         <ul class="nav-links">
+            <li><a href="#overview">年度概览</a></li>
             <li><a href="#education">教育背景</a></li>
             <li><a href="#experience">工作经历</a></li>
-            <li><a href="#projects">项目经验</a></li>
+            <li><a href="#projects">代表项目</a></li>
+            <li><a href="#ledger">项目台账</a></li>
+            <li><a href="#review">年度述职</a></li>
             <li><a href="#software">自主研发软件</a></li>
             <li><a href="#skills">专业技能</a></li>
             <li><a href="#publications">论文发表</a></li>
@@ -129,6 +160,23 @@
 
     <!-- 主内容区 -->
     <main class="container">
+        <!-- 年度概览 -->
+        <section class="section" id="overview">
+            <div class="section-title">
+                <div class="section-icon">📈</div>
+                <h2>年度概览</h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card"><div class="stat-num">70+</div><div class="stat-label">2026年牵头及参与项目</div></div>
+                <div class="stat-card"><div class="stat-num">50</div><div class="stat-label">2026年安全评估</div></div>
+                <div class="stat-card"><div class="stat-num">7</div><div class="stat-label">2026年咨询审核</div></div>
+                <div class="stat-card"><div class="stat-num">10+</div><div class="stat-label">2026年投标项目</div></div>
+                <div class="stat-card"><div class="stat-num">115</div><div class="stat-label">台账收录项目（2021—2026）</div></div>
+                <div class="stat-card"><div class="stat-num">0</div><div class="stat-label">2026年业主投诉</div></div>
+            </div>
+            <div class="stat-note">项目台账依据 2021—2026 年度述职及项目工作量提报材料整理，仅展示技术成果与工作内容。</div>
+        </section>
+
         <!-- 教育背景 -->
         <section class="section" id="education">
             <div class="section-title">
@@ -141,7 +189,7 @@
                     <div class="timeline-header">
                         <div>
                             <div class="timeline-title">东北大学</div>
-                            <div class="timeline-company">结构工程(桥梁安全评估方向) · 硕士</div>
+                            <div class="timeline-company">结构工程（桥梁安全评估方向）· 硕士</div>
                         </div>
                         <div class="timeline-date">2015.09 - 2018.01</div>
                     </div>
@@ -151,7 +199,7 @@
                     <div class="timeline-header">
                         <div>
                             <div class="timeline-title">东北大学</div>
-                            <div class="timeline-company">土木工程(大土木方向) · 本科</div>
+                            <div class="timeline-company">土木工程（大土木方向）· 本科</div>
                         </div>
                         <div class="timeline-date">2011.09 - 2015.06</div>
                     </div>
@@ -171,105 +219,139 @@
                     <div class="timeline-header">
                         <div>
                             <div class="timeline-title">中铁工程设计咨询集团有限公司</div>
-                            <div class="timeline-company">桥梁院 · 工程师</div>
+                            <div class="timeline-company">桥梁院 · 工程师（2020.8 起）</div>
                         </div>
-                        <div class="timeline-date">2018.01 - 至今</div>
+                        <div class="timeline-date">2018.02 - 至今</div>
                     </div>
                     <div class="timeline-desc">
                         <ul>
-                            <li><b>设计负责人</b>：主持200余项涉铁安全评估/咨询/设计项目（高铁、普铁、单轨），含平陆运河、天津轨道交通Z2线、京雄高速跨京广高铁、阜蒙宿铁路等国家及省市级重点项目</li>
-                            <li><b>技术骨干</b>：参与成达万、龙龙等高铁项目桥梁全流程设计；首创350km/h双线高铁桥梁全预制装配体系（郑济高铁），获科学技术成果评价证书</li>
-                            <li>精通涉铁安评及MIDAS Civil、PLAXIS、ABAQUS等有限元计算；多次组织涉铁专题直播培训及企业内PLAXIS涉铁安全应用培训</li>
+                            <li><b>设计负责人</b>：主持200余项涉铁安全评估/咨询/设计项目（高铁、普铁、单轨、城轨），含平陆运河、天津轨道交通Z2线、京雄高速跨京广高铁、阜蒙宿铁路等国家及省市级重点项目</li>
+                            <li><b>技术骨干</b>：参与成达万、龙龙、南防、武梅等高铁项目桥梁全流程设计；首创350km/h双线高铁桥梁全预制装配体系（郑济高铁），获科学技术成果评价证书</li>
+                            <li><b>技术能力</b>：精通涉铁安评与有限元计算（MIDAS Civil、PLAXIS 3D、ABAQUS、桥博等）；多次组织涉铁专题直播培训及企业内PLAXIS涉铁安全应用培训</li>
+                            <li><b>部门管理支撑</b>：承担检测五室年度计划、人员技术履历与资格授权、仪器检定校准、内审及CMA章报告台账等管理工作；早期担任检测室设备管理员</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 项目经验 -->
+        <!-- 代表项目 -->
         <section class="section" id="projects">
             <div class="section-title">
                 <div class="section-icon">🏗️</div>
-                <h2>项目经验</h2>
+                <h2>代表项目</h2>
             </div>
-            <div class="projects-grid">
-                    <div style="display:flex;align-items:center;gap:8px;margin:4px 0 6px;">
-                        <span style="background:#1e3c72;color:#fff;border-radius:6px;padding:3px 10px;font-size:0.85rem;font-weight:bold;">设计负责人 · 主持</span>
+            <span class="group-label">设计负责人 · 主持</span>
+            <div class="feature-list" style="margin-top:10px;">
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">新建阜阳至蒙城至宿州（淮北）铁路 — 全线涉既有铁路安全评估</span><span class="feature-cat">安全评估 · 安徽省重点项目</span></div>
+                        <div class="feature-desc">主持编制接轨既有铁路必备文件《接轨方案安全评估报告》，全线7处与既有高铁、普铁交叉/并行节点，经协调与涉铁合规审查，保证安徽省重点项目及时推进。</div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <span class="project-title">新建阜阳至蒙城至宿州(淮北)铁路 — 全线涉既有铁路安全评估</span>
-                            <span class="project-category">安全评估 · 安徽省重点项目</span>
-                        </div>
-                        <div class="project-desc">主持编制接轨既有铁路必备文件《接轨方案安全评估报告》，全线7处与既有高铁、普铁交叉/并行节点，经协调与涉铁合规审查，保证安徽省重点项目及时推进。</div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">京雄高速公路支线京港澳高速段京广高铁跨线桥（K44+972）</span><span class="feature-cat">方案咨询·安全评估·施工图咨询 · 集团优秀工程咨询成果奖二等奖(排序1)</span></div>
+                        <div class="feature-desc">铁路局首次同意公路桥分幅转体上跨高铁，解决转体墩位、分幅/整幅比选、既有铁路位移控制与坠落物风险，采用MIDAS Civil、桥博计算。</div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <span class="project-title">京雄高速公路支线京港澳高速段京广高铁跨线桥(K44+972)</span>
-                            <span class="project-category">方案咨询·安全评估·施工图咨询 · 获集团优秀工程咨询成果奖二等奖(排序1)</span>
-                        </div>
-                        <div class="project-desc">铁路局首次同意公路桥分幅转体上跨高铁，解决转体墩位、分幅/整幅比选、既有铁路位移控制与坠落物风险，采用MIDAS Civil、桥博计算，获2026年度集团公司优秀工程咨询成果奖二等奖(排序1)。</div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">沙河电厂至祥和大街长输供热管网工程</span><span class="feature-cat">方案安评·施工图审核</span></div>
+                        <div class="feature-desc">一处U槽、两处顶管下穿、一处钢结构桥梁上跨，配合业主三次出文件，涉及南水北调专题协调；单项目工作量相当于四处安评与咨询。</div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <span class="project-title">首都航天机械有限公司新建晋庄铁路专用线工程</span>
-                            <span class="project-category">定测·初步设计</span>
-                        </div>
-                        <div class="project-desc">黄土地区，含高墩、T构、小曲线半径、环境保护区等复杂工况，协调多专业完成初步设计。</div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">昌平区6处河道综合治理涉铁工程</span><span class="feature-cat">安全评估 · 重难点项目群</span></div>
+                        <div class="feature-desc">北沙河、南沙河、关沟河、辛店一道河等节点邻近京张、京包等铁路；补充洪水冲刷计算与水位校核，指导路外单位专项设计并多次上会汇报。</div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <span class="project-title">天津市轨道交通Z2线一期涉铁节点工程</span>
-                            <span class="project-category">咨询·安全评估 · 天津市重点工程</span>
-                        </div>
-                        <div class="project-desc">主持上跨津山铁路北塘站、北环系上下行线及下穿蓟港铁路等5处涉铁节点，安评计算满足规范，利用MIDAS Civil保障上跨桥结构安全。</div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">首都航天机械有限公司新建晋庄铁路专用线工程</span><span class="feature-cat">定测·初步设计</span></div>
+                        <div class="feature-desc">黄土地区，含高墩、T构、小曲线半径、环境保护区等复杂工况，完成桥梁专业初步设计修编并协调多专业。</div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <span class="project-title">西部陆海新通道(平陆)运河近邻黎钦铁路工程技术咨询</span>
-                            <span class="project-category">技术咨询 · 国家重点项目(一带一路)</span>
-                        </div>
-                        <div class="project-desc">主持马道、企石枢纽及上游航道近邻黎钦铁路两处技术咨询，研判地勘与施工方案，确保大断面深开挖及降水对邻近铁路位移影响可控。</div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">天津市轨道交通Z2线一期涉铁节点工程</span><span class="feature-cat">咨询·安全评估 · 天津市重点工程</span></div>
+                        <div class="feature-desc">主持上跨津山铁路北塘站、北环系上下行线及下穿蓟港铁路等5处涉铁节点，承担下部结构计算与盾构下穿蓟港铁路安评。</div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <span class="project-title">百余项国家、省部级涉铁安评/咨询/设计项目</span>
-                            <span class="project-category">安全评估 · 综合</span>
-                        </div>
-                        <div class="project-desc">覆盖高铁、单轨、普铁，代表项目：通苏嘉甬铁路节点改造、汾湖市政道路下穿通苏嘉甬、汉川涉铁道路下穿沿江高铁、北京昌平电力管线下穿京包客专、G25长深高速改扩建涉铁段、津潍高铁跨南港铁路、芜湖徽州路下穿芜湖轨道交通等；近五年累计完成200余项涉铁安评。</div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">西部陆海新通道（平陆）运河近邻黎钦铁路工程技术咨询</span><span class="feature-cat">技术咨询 · 国家重点项目（一带一路）</span></div>
+                        <div class="feature-desc">承担企石枢纽两处运河航道模型计算与报告，补充地下水位下降对铁路影响分析，四次赴南宁铁路局汇报。</div>
                     </div>
-                    <div style="display:flex;align-items:center;gap:8px;margin:18px 0 6px;">
-                        <span style="background:#2980b9;color:#fff;border-radius:6px;padding:3px 10px;font-size:0.85rem;font-weight:bold;">主要技术骨干 · 参与</span>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">北京市海淀区北三环西路23号项目邻近京包客专/京张高铁工程</span><span class="feature-cat">安全评估·第三方监测</span></div>
+                        <div class="feature-desc">深大基坑邻近高铁隧道段，作为牵头单位指导路外设计院补充工况计算、负责涉铁流程手续对接，并多次组织监测汇报。</div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <span class="project-title">新建成都至达州至万州铁路</span>
-                            <span class="project-category">定测·可研·初设·施工图·配施</span>
-                        </div>
-                        <div class="project-desc">定测承担桥涵水文与测绘，初设、施工图共完成23座工点桥设计，参与涪江主桥钢混结合段、嘉陵江局部计算，并承担达州配施。</div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">文蒙涵洞接长工程专项有限元计算</span><span class="feature-cat">PLAXIS 3D · 现场工期控制项目</span></div>
+                        <div class="feature-desc">建立三维有限元模型，完成加支撑/加斜撑/底部支撑等多支护方案比选与参数优化，确定325mm双层钢筋混凝土桩方案并配合现场试验。</div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <span class="project-title">新建龙岩至龙川铁路武平至梅州段</span>
-                            <span class="project-category">初步设计·施工图设计</span>
-                        </div>
-                        <div class="project-desc">完成初设10座、施工图7座工点桥设计（含陡坡、岩溶大跨特殊工点），同期完成工点数目最多。</div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">新建成都至达州至万州铁路</span><span class="feature-cat">定测·可研·初设·施工图·配施</span></div>
+                        <div class="feature-desc">定测承担桥涵水文与测绘，初设、施工图共完成23座工点桥设计，参与涪江主桥钢混结合段、嘉陵江斜拉桥索梁索塔局部计算，并承担达州配施。</div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <span class="project-title">郑州至济南铁路濮阳至省界段 — 时速350公里双柱式桥墩</span>
-                            <span class="project-category">桥梁设计</span>
-                        </div>
-                        <div class="project-desc">负责桥墩有限元计算与设计，首创高烈度350km/h双线高铁桥梁全预制装配体系并规模化应用。</div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">新建龙岩至龙川铁路武平至梅州段</span><span class="feature-cat">初步设计·施工图设计</span></div>
+                        <div class="feature-desc">完成初设10座、施工图7座工点桥设计（含陡坡、岩溶大跨特殊工点），同期完成工点数目最多。</div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-header">
-                            <span class="project-title">桥梁施工监测与支架检算</span>
-                            <span class="project-category">施工监测</span>
-                        </div>
-                        <div class="project-desc">完成泸州沱江特大桥、芜湖单轨T构线形应力及邻近城际雨水渠箱等监测，并完成邯郸斜拉桥现浇支架检算，指导施工开展。</div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">郑州至济南铁路濮阳至省界段 — 时速350公里双柱式桥墩</span><span class="feature-cat">桥梁设计</span></div>
+                        <div class="feature-desc">负责桥墩有限元计算与设计，首创高烈度350km/h双线高铁桥梁全预制装配体系并规模化应用。</div>
                     </div>
+            </div>
+        </section>
+
+        <!-- 项目台账 -->
+        <section class="section" id="ledger">
+            <div class="section-title">
+                <div class="section-icon">🗂️</div>
+                <h2>项目台账（2021—2026）</h2>
+            </div>
+            <div class="filter-bar">
+                <div class="filter-row">
+                    <span class="filter-label">年份</span>
+                    <button class="filter-btn active" data-year="all">全部</button>
+            <button class="filter-btn" data-year="2026">2026</button>
+            <button class="filter-btn" data-year="2025">2025</button>
+            <button class="filter-btn" data-year="2023">2023</button>
+            <button class="filter-btn" data-year="2022">2022</button>
+            <button class="filter-btn" data-year="2021">2021</button>
                 </div>
+                <div class="filter-row">
+                    <span class="filter-label">类别</span>
+                    <button class="filter-btn active" data-cat="all">全部</button>
+            <button class="filter-btn" data-cat="安评">安评</button>
+            <button class="filter-btn" data-cat="咨询">咨询</button>
+            <button class="filter-btn" data-cat="设计">设计</button>
+            <button class="filter-btn" data-cat="监测">监测</button>
+            <button class="filter-btn" data-cat="投标">投标</button>
+            <button class="filter-btn" data-cat="科研">科研</button>
+            <button class="filter-btn" data-cat="软件">软件</button>
+            <button class="filter-btn" data-cat="管理">管理</button>
+                </div>
+                <div class="filter-row">
+                    <span class="filter-label">检索</span>
+                    <input id="ledgerSearch" class="search-input" type="search" placeholder="输入项目名称、铁路线路或技术关键词，如：京张高铁、PLAXIS、转体…">
+                </div>
+            </div>
+            <div class="ledger-meta" id="ledgerMeta"></div>
+            <div class="ledger-list" id="ledgerList"></div>
+        </section>
+
+        <!-- 年度述职 -->
+        <section class="section" id="review">
+            <div class="section-title">
+                <div class="section-icon">📋</div>
+                <h2>年度述职摘要</h2>
+            </div>
+            <div class="review-box">
+                <h3>2026 年度 · 生产攻坚与技术赋能</h3>
+                <ul>
+                    <li><b>涉铁安评与咨询</b>：作为项目负责人统筹涉铁安全评估、施工图咨询及投标技术工作，全年完成安评50项、咨询审核7项、投标10余项，覆盖铁路干线、城际高铁、城市轨道交通，涉及顶管拉管、邻近基坑、上跨桥梁、河道治理等工点类型，按期交付、业主零投诉；以实操带教方式培养新人。</li>
+                    <li><b>涉铁设计与监测</b>：完成晋庄专用线初步设计修编、文蒙涵洞接长专项计算（PLAXIS 3D 多支护方案比选）、房山线阎村车辆段排水干管下穿燕房线方案设计及概算；完成阳泉城市生命线、邢台供水管道隐患消除等专项设计审核，以及唐河治理、北三环基坑等监测方案审核与技术管理。</li>
+                    <li><b>铁路主体设计与专项提升</b>：配合如苏湖、通苏嘉、南防等重点铁路项目开展 PLAXIS 3D 三维有限元计算；结合温福双56m连续梁开展铁路连续梁设计与现场技术交底、营业线施工配合。</li>
+                    <li><b>AI 赋能自主开发</b>：自主研发桥渡水文计算软件（铁路四大院水文算法、百年设计水位推算、涵洞孔径推荐、多省份地方算法与多年径流流量计算）及 PLAXIS 模型导入小插件，已在院内科研平台与生产中使用。</li>
+                    <li><b>检测业务管理支撑</b>：承担检测五室日常管理支撑，完成8台不合格仪器返厂重校、人员台账与技术履历/资格授权更新、设备借用规则梳理及年度内审等工作。</li>
+                </ul>
+                <h3>2021 / 2023 年度 · 能力积累与项目攻坚</h3>
+                <ul>
+                    <li>2021年：完成下花园滨河西路下穿京包铁路（近十版模型、零位移控制）、北京轨道交通13A线盾构接收井、岳阳海泰路下穿蒙华铁路（负责人）、广州大迳河下穿广清城际（负责人）等安评；成达万铁路初设鉴修与施工图10个工点、柳梧铁路3座桥梁、郑济铁路桥墩设计；兼任检测室设备管理员。</li>
+                    <li>2023年：担任南防铁路定测桥梁组长、武梅铁路十处工点初设；主持/参与平陆运河近黎钦铁路五处节点、汾湖站蓄车场大基坑、衡昔高速、津潍高铁滨海南特大桥、天津Z2线等重难点安评与咨询；完成科研课题《研2020-18 工程下穿高铁桥梁变形及模型修正研究》结题。</li>
+                </ul>
+            </div>
         </section>
 
         <!-- 自主研发软件 -->
@@ -316,6 +398,24 @@
                         </ul>
                     </div>
                 </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-title">桥渡水文计算软件</span>
+                        <span class="project-category">软件研发 · 2026</span>
+                    </div>
+                    <div class="project-desc">
+                        <p>围绕生产痛点自主编制，涵盖铁路四大院水文算法、百年设计水位推算、涵洞孔径推荐、多省份地方算法及多年径流流量计算等核心模块，替代传统手算模式，已在桥梁院科研平台使用，显著提升水文计算效率与规范性。</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-title">PLAXIS 模型导入小插件</span>
+                        <span class="project-category">效率工具 · 2026</span>
+                    </div>
+                    <div class="project-desc">
+                        <p>实现外部几何、地层与荷载的批量导入，大幅缩短复杂基坑、涉铁工程三维有限元建模周期，有效提升建模与计算效率。</p>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -334,6 +434,7 @@
                         <span class="skill-tag">ANSYS</span>
                         <span class="skill-tag">MIDAS CIVIL</span>
                         <span class="skill-tag">桥博</span>
+                        <span class="skill-tag">理正</span>
                     </div>
                 </div>
                 <div style="margin-bottom:10px;">
@@ -342,6 +443,7 @@
                         <span class="skill-tag">PLAXIS 2D/3D</span>
                         <span class="skill-tag">MIDAS GTS</span>
                         <span class="skill-tag">OpenSees</span>
+                        <span class="skill-tag">FEA</span>
                     </div>
                 </div>
                 <div>
@@ -351,6 +453,7 @@
                         <span class="skill-tag">MATLAB</span>
                         <span class="skill-tag">ParaView</span>
                         <span class="skill-tag">Office</span>
+                        <span class="skill-tag">WorkBuddy / Trae AI 辅助开发</span>
                     </div>
                 </div>
             </div>
@@ -413,7 +516,7 @@
             <div style="background:#fff;padding:14px 18px;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,0.06);margin-bottom:10px;">
                 <div style="font-weight:bold;color:#1e3c72;margin-bottom:6px;">科研课题</div>
                 <ul style="padding-left:20px;color:#666;font-size:0.95rem;line-height:1.6;">
-                    <li>牵头中国中铁股份公司引导科研课题《研2020-18 工程下穿高铁桥梁变形及模型修正研究》（课题共同申报人、项目联系人），完成科研报告1份</li>
+                    <li>牵头中国中铁股份公司引导科研课题《研2020-18 工程下穿高铁桥梁变形及模型修正研究》（课题共同申报人、项目联系人），完成两处共四个PLAXIS模型验证与参数修正、结题报告及论文核心章节</li>
                     <li>参与《基于市域线路特征(120Km)跨座式单轨桥梁关键技术研究》，据此申请发明专利</li>
                     <li>参与《研2019-66 长联大跨无砟轨道连续钢桁梁桥施工控制关键技术研究》，据此申请实用新型专利</li>
                 </ul>
@@ -468,7 +571,59 @@
 
     <!-- 页脚 -->
     <footer class="footer">
-        <p>Copyright © 2026 孙智道 | 个人履历</p>
+        <p>Copyright © 2026-2027 孙智道 | 个人履历 · 最后更新 2027-01-01</p>
     </footer>
+
+    <script>
+        const PROJECTS = [{"y": 2026, "c": "安评", "t": "昌平区定祥街（昌和路～京藏高速辅路）道路工程下穿京张高铁和东北环铁路安全评估", "d": "按铁五院新方案重改计算及报告，现场变更后再次复核；开挖规模大、位移控制严格"}, {"y": 2026, "c": "安评", "t": "首钢水系再生水引入工程下穿大台铁路防护工程设计安评报告", "d": "方涵下穿铁路施工影响评估，支护结构紧邻原防护结构；审核外单位成果"}, {"y": 2026, "c": "安评", "t": "永定河石景山段麻峪村堤防邻近丰沙铁路及高井沟综合管线改移下穿丰沙铁路安评", "d": "两项施工对铁路影响的安评计算与报告编制"}, {"y": 2026, "c": "安评", "t": "芜湖奇瑞新能源四期新建40TPB涂装车间连通安全评估", "d": "下穿芜湖单轨施工过程模拟，按专家意见三次大改模型"}, {"y": 2026, "c": "投标", "t": "昌平区北沙河、南沙河、关沟河、辛店一道河等6处河道综合治理涉铁工程投标", "d": "一主二副投标技术文件编制，覆盖关沟河、北沙河、南口镇、南沙河等工点"}, {"y": 2026, "c": "安评", "t": "汉沽35千伏风电项目集电线路钻越津山铁路与津秦高铁涉铁工程安全评估", "d": "2根φ150mm保护管合束水平定向钻非开挖穿越；审核外单位安评"}, {"y": 2026, "c": "安评", "t": "河北玉田200MW风电项目35kV集电线路下穿京唐城际铁路顶管工程安全评估", "d": "1-D1600铁路专用钢筋混凝土管泥水平衡顶进；审核外单位安评"}, {"y": 2026, "c": "安评", "t": "郑州航空港区迎宾大道上跨机南城际安全评估", "d": "2019年项目重启，按最新管理文件更新，补充五处管线下穿计算与施工阶段修改"}, {"y": 2026, "c": "投标", "t": "石景山永定河西山流域水生态保护修复一期工程铁路安全评估、咨询服务投标", "d": "一主二副安评咨询投标文件编制"}, {"y": 2026, "c": "监测", "t": "唐河治理工程（清苑区段）第三方监测方案", "d": "三次现场踏勘及会议，审核外单位监测方案，编制周报月报"}, {"y": 2026, "c": "咨询", "t": "粤东城际铁路龙湖至汕头站特大桥上跨黄泰立交工程匝道技术评价报告", "d": "涉及下方燃气管线、多处框架墩及两处匝道建模，涉公路安评按广东地方要求编制"}, {"y": 2026, "c": "安评", "t": "燕煤阜城100MW风力发电项目下穿石衡沧港城际铁路防护（拉管）工程安全评估（第一、二册）", "d": "审核外单位拉管下穿安评报告与计算"}, {"y": 2026, "c": "安评", "t": "邢台市白马河综合治理工程京广铁路桥下防护工程安全评估报告", "d": "审核外单位安评"}, {"y": 2026, "c": "安评", "t": "长春市四处涉铁节点工程安全评估（龙北联络线K2+930 2-17.5m顶进框架桥）", "d": "审核外单位沈阳局项目安评，配合路局审查"}, {"y": 2026, "c": "安评", "t": "北京市海淀区北三环西路23号项目邻近京包客专基坑支护工程安全评估", "d": "作为牵头单位指导路外设计院补充详细工况计算，负责全部涉铁流程手续对接；铁路局重点项目"}, {"y": 2026, "c": "监测", "t": "北京市海淀区北三环西路23号项目邻近京包客专第三方监测", "d": "多次组织汇报并与铁路局沟通，配合将全站仪监测优化为静力水准"}, {"y": 2026, "c": "设计", "t": "阳泉市城市生命线工程地下排水管网监测工程泉东路片区下穿铁路防护工程专项设计及概算", "d": "顶管下穿铁路设计审核及概算审核，三次配合预算出具盖章文件"}, {"y": 2026, "c": "投标", "t": "邯济高速涉铁段咨询及安全评估投标", "d": "独立完成一主三副投标技术文件编制"}, {"y": 2026, "c": "安评", "t": "沙河电厂至祥和大街长输供热管网工程方案设计安评报告", "d": "U槽、两处顶管下穿、一处上跨钢结构桥梁检算，配合业主三次出文件；相当于四处安评工作量"}, {"y": 2026, "c": "投标", "t": "沙河电厂至祥和大街长输供热管网工程方案安全评估+施工图审核投标", "d": "一主三副投标技术文件编制"}, {"y": 2026, "c": "安评", "t": "涞宝路新线高速公路涉铁工程三合庄主线桥上跨京原铁路方案设计安评报告", "d": "大跨转体桥、山区上跨铁路路基段，整体设计图纸修改与孔跨调整后重出安评"}, {"y": 2026, "c": "投标", "t": "北京市昌平区南口路下穿京通铁路涉铁改造项目安全评估投标", "d": "一主两副投标技术文件编制"}, {"y": 2026, "c": "安评", "t": "天津市大港电厂至南港工业区蒸汽管网建设项目涉铁工程（下穿津潍高铁直埋、南港铁路顶管、港铁专用线）", "d": "三处涉铁节点防护工程安评审核"}, {"y": 2026, "c": "监测", "t": "费家村110KV输变电工程电缆隧道下穿铁路工程东北环线K46+142监测方案", "d": "审核外单位监测方案"}, {"y": 2026, "c": "咨询", "t": "通州区温榆河右岸步道连通项目下穿京承铁路工程", "d": "提前介入方案对接与优缺点比选，定案后挡墙检算及施工图审核报告"}, {"y": 2026, "c": "投标", "t": "北京市六环路（京哈高速～大件路段）改扩建工程与京津城际、京沪、京九等铁路交叉工程安评投标", "d": "前期项目信息对接，一主两副投标，涉及良陈铁路、京广高铁、京广铁路三处工点"}, {"y": 2026, "c": "安评", "t": "涞宝路新线高速公路第9标段施工便道上跨京原铁路桥方案设计安评报告", "d": "上跨铁路隧道方案变更，计算及报告重出"}, {"y": 2026, "c": "安评", "t": "天津国电电力海晶盐光互补项目下穿津潍高铁防护工程（3处安评+3份评估校核报告）", "d": "拉管下穿津潍高铁安评与评估校核报告审核"}, {"y": 2026, "c": "设计", "t": "邢台市信都区供水管道隐患消除工程设计", "d": "审核外单位设计图纸及计算书"}, {"y": 2026, "c": "设计", "t": "昌黎县滦河综合治理工程下穿京哈铁路K214+782堤防工程方案设计", "d": "现场勘探及铁路局会议，方案设计审核"}, {"y": 2026, "c": "安评", "t": "河北华电廊坊安次东沽港110KV管网电力下穿津霸客专桥梁安全评估", "d": "按路局会议意见更新安评报告"}, {"y": 2026, "c": "安评", "t": "昌平区北沙河、南沙河、关沟河、辛店一道河等6处河道综合治理涉铁工程安全评估", "d": "指导路外单位涉铁专项设计、牵头设计院会议、上会审查；补充洪水冲刷计算、水位校核、施工安全影响与检测方案，基于有限元模型制作汇报材料"}, {"y": 2026, "c": "设计", "t": "轨道交通房山线阎村车辆段及燕房线阎村北停车场排水干管工程下穿燕房线方案设计", "d": "协调钻探/物探/测量/概算，完成初步设计方案及概算并通过轨道公司评审"}, {"y": 2026, "c": "咨询", "t": "首钢水系再生水引入工程铁路专项方案咨询及下穿铁路防护工程施工图咨询报告", "d": "基坑计算、方涵结构检算、防护桩检算；审核外单位图纸"}, {"y": 2026, "c": "咨询", "t": "烟煤阜城拉管施工图审核报告（第一、二册）", "d": "审核外单位施工图，按指标变化提出审查意见"}, {"y": 2026, "c": "咨询", "t": "石景山永定河西山流域水生态保护修复一期工程施工图审核报告（两处设计工点）", "d": "顶力、井防护、注浆计算及施工图审核"}, {"y": 2026, "c": "咨询", "t": "沙河电厂至祥和大街长输供热管网工程方案设计施工图审核报告", "d": "U槽、基坑、顶管及钢结构桥梁从上至下检算，配合业主三版文件"}, {"y": 2026, "c": "咨询", "t": "通州区温榆河右岸步道连通项目下穿京承铁路工程施工图审核报告", "d": "水文审查、方案比选、挡墙检算"}, {"y": 2026, "c": "设计", "t": "首都航天机械有限公司新建晋庄铁路专用线工程初步设计修编", "d": "固店村1号大桥等工点出蓝图、冲刷与岩溶区展开图，重新核对初设资料并与业主对接反馈"}, {"y": 2026, "c": "设计", "t": "文蒙涵洞接长工程专项有限元计算", "d": "PLAXIS 3D 建立三维模型，开展加支撑/加斜撑/底部支撑等多支护方案比选与参数优化，确定325mm双层钢筋混凝土桩方案并配合现场试验"}, {"y": 2026, "c": "设计", "t": "温福双56m连续梁设计及现场技术交底与施工配合", "d": "系统梳理铁路连续梁设计流程与规范体系，开展现场技术交底与营业线施工配合"}, {"y": 2026, "c": "设计", "t": "如苏湖、通苏嘉、南防等重点铁路项目复杂工况三维有限元计算", "d": "运用 PLAXIS 3D 开展关键工点多方案比选与参数优化，协助稳定设计方案"}, {"y": 2026, "c": "软件", "t": "桥渡水文计算软件自主研发", "d": "涵盖铁路四大院水文算法、百年设计水位推算、涵洞孔径推荐、多省份地方算法及多年径流流量计算，已在桥梁院科研平台使用"}, {"y": 2026, "c": "软件", "t": "PLAXIS 模型导入小插件自主研发", "d": "实现外部几何、地层与荷载批量导入，缩短复杂基坑与涉铁工程三维有限元建模周期"}, {"y": 2026, "c": "管理", "t": "检测五室2026年度管理支撑工作", "d": "年度六个计划编制、人员台账与技术履历/资格授权更新、仪器检定校准与供方评定、8台不合格仪器返修重校、内审及整改、CMA章报告台账、设备借用管理"}, {"y": 2025, "c": "设计", "t": "邯郸市北仓路上跨京广铁路斜拉桥主桥箱梁支架检算及内箱室支架、模板受力检算", "d": "盘扣支架全公式推导计算书，与施工单位沟通支架间距与直径，专家审查后修改并绘制加长图"}, {"y": 2025, "c": "设计", "t": "北京市阎村北停车场排水干管下穿燕房线工程方案研究", "d": "灌注桩与钢板桩方案比选、建安费测算及涉地铁费用细化，与业主及涉铁管理部门对接"}, {"y": 2025, "c": "安评", "t": "新建阜阳至蒙城至宿州（淮北）铁路项目接轨安全评估报告（总述）", "d": "按上海局与业主要求补充全线涉铁安评，完成上跨青阜线、上跨京九线等安评建模与专审，校核铁四院报告并合订近三百页总报告"}, {"y": 2025, "c": "咨询", "t": "下穿正定化轻专用线新建防护套管工程施工图咨询", "d": "负责审核施工图24张、形成意见22条"}, {"y": 2025, "c": "安评", "t": "G25长深高速上跨及下穿京哈、唐曹、津山、津秦铁路及唐包铁路并行段5处涉铁工程安评", "d": "（76+130+76）m预应力混凝土转体连续梁计算；桩板方案与路基方案比选及单独上会；并行段按新资料修改模型与报告"}, {"y": 2025, "c": "安评", "t": "京雄高速变更施工方案更正施工图的安评", "d": "悬臂浇筑改现浇，重改模型，控制工况由运营工况改为现浇工况，重算并开会汇报"}, {"y": 2025, "c": "咨询", "t": "京雄高速变更施工方案更正施工图的审核报告", "d": "重新计算新梁部、转体系统、桥墩下部基础、支架方案及基础计算与图纸"}, {"y": 2025, "c": "安评", "t": "涞宝路新线高速公路涉铁工程三合庄主线桥上跨京原铁路方案设计安评及咨询", "d": "大跨转体桥与山区上跨铁路路基段安评与咨询报告"}, {"y": 2025, "c": "咨询", "t": "通州北运河副中心段堤防加固工程施工前期", "d": "现场踏勘、水文计算、既有铁路资料调查及与铁路局沟通"}, {"y": 2025, "c": "安评", "t": "金凤西路三期道路建设工程涉粤东城际铁路安全评估报告", "d": "审核线站院安评计算部分，指出模型问题并复核两遍"}, {"y": 2025, "c": "安评", "t": "宜昌市高铁新城调压站中压燃气管道下穿沪渝蓉高速铁路防护工程评估报告", "d": "审核线站院安评计算部分，提出改进意见"}, {"y": 2025, "c": "咨询", "t": "昌平区三处涉河道项目设计前期", "d": "铁路资料搜集、现场踏勘、初步方案确定及涉铁节点费用估算"}, {"y": 2025, "c": "安评", "t": "通苏嘉甬铁路相交道路节点改造工程（周松线、周湖线、金厍路、莘七线）安全评估", "d": "邻近铁路桥拆除新建、半幅施工及管道开挖等多节点安评，完成内部送审及外部审核意见修改"}, {"y": 2025, "c": "安评", "t": "沧县长芦风电场项目下穿石衡沧港城际铁路防护工程安评报告", "d": "拉管下穿铁路桥及路基；审核外单位安评并自签设计复核专审完整送审流程"}, {"y": 2025, "c": "安评", "t": "怀安6处安评接长及北环路管线下穿安评", "d": "张呼客专转运营线后补充六处接长安评，按三院模板整理为一本报告"}, {"y": 2025, "c": "安评", "t": "蓝景丽家大钟寺家居广场拆除项目邻近京张高铁工程安评报告", "d": "设计/专审；依据现场照片及有限图纸估计既有建筑结构，搜集京张高铁隧道资料并开展建筑建模"}, {"y": 2025, "c": "安评", "t": "北三环西路23号项目邻近京张高铁工程安评报告", "d": "设计/专审；深大基坑邻近京张高铁隧道段，开挖大、建筑布置复杂"}, {"y": 2025, "c": "咨询", "t": "正定车站西街综合管网建设下穿铁路施工图咨询报告", "d": "审核套管支护明挖下穿铁路施工图及理正基础计算文件，自签设计复核专审"}, {"y": 2025, "c": "安评", "t": "唐山高新区京唐智慧港110KV变电站进线电力隧道1-2.8m顶管下穿京唐城际铁路工程安评", "d": "设计/专审；设计方案变更后同步复核，审核天津安评并完成完整送审流程"}, {"y": 2025, "c": "安评", "t": "华润阜城50兆瓦储备类风电场集电线路钻越石衡沧港城际铁路防护工程安评与咨询", "d": "审核外单位安评及咨询报告，多次变更与修改，自签设计复核专审"}, {"y": 2025, "c": "安评", "t": "中关村生命科学园三期及北四村棚户区改造雨水排除工程下穿京张高铁和东北环铁路安评", "d": "设计/专审；基坑下穿框架桥，开挖深度大、位移控制严格"}, {"y": 2025, "c": "安评", "t": "秦皇岛市抚宁区污水处理再利用提升项目中水管线下穿京哈铁路顶管工程安评", "d": "两处位置下穿铁路计算，审核天津安评并自签设计复核专审"}, {"y": 2025, "c": "安评", "t": "天津市主城区再生水管网连通工程第二批下穿京津城际延伸线、津秦高铁及津山铁路防护工程", "d": "审核天津安评并自签设计复核专审"}, {"y": 2025, "c": "安评", "t": "昌平区关沟河、南沙河、北沙河综合整治工程邻近京包铁路、京包客专及东北环线安评", "d": "河道地形与建模复杂，采用多种水文计算方法并核对参数汇报铁路局，处理设计原则多次变更"}, {"y": 2025, "c": "咨询", "t": "清河（海淀段）滨水空间建设工程涉及京包客专安评前期", "d": "现场踏勘、初步方案对接、安评初步估计及报审材料提交"}, {"y": 2025, "c": "安评", "t": "文安洼蓄滞洪区（河北省部分）防洪工程下穿京九铁路安评报告修改", "d": "堤防加高导致梁底净高不足问题论证，审核铁三院安评并自签设计复核专审"}, {"y": 2025, "c": "设计", "t": "昌平区定祥街道路下穿京张高铁和东北环线铁路施工图设计安评", "d": "完成初步计算，框架桥下方刷方约4m，京张高铁变形控制严格"}, {"y": 2023, "c": "咨询", "t": "天津港北港路南延工程上跨进港二线、一线走行线及新二联线等铁路桥梁施工图设计咨询", "d": "承担所有下部结构计算与报告编写；运用 midas 完成（52+54）m T构、（75+71）m T构、（60.5+110+64.5）m连续梁等特殊结构及桥墩上下部计算"}, {"y": 2023, "c": "咨询", "t": "天津市轨道交通Z2线一期工程方案设计及施工图设计审核咨询", "d": "上跨津山铁路北塘站、北环铁路上下线及进港三线、中海货运专用线等节点；T构/连续梁/简支梁方案咨询与施工图审核，30m桥博小箱梁、上下部及基坑计算"}, {"y": 2023, "c": "安评", "t": "天津市轨道交通Z2线一期工程上跨津山铁路、北环铁路、进港三线、中海货运专线及下穿蓟港铁路安全评估", "d": "负责渤龙湖站—春华路站区间下穿蓟港铁路安评；盾构下穿框架涵与路基模型反复计算、参数修正与加固措施复核，上会出报告"}, {"y": 2023, "c": "安评", "t": "天津市杨柳青水厂原水管线工程下穿京沪高铁京津联络线顶管工程安全评估", "d": "按天佑工管要求修改安评报告，两次赴天佑工管汇报，调整铁路影响区取值范围"}, {"y": 2023, "c": "安评", "t": "锦州绕城公路下穿朝凌高铁工程安全评估", "d": "审核外单位报告与模型，形成审核意见并复核多方案计算"}, {"y": 2023, "c": "安评", "t": "广西隆安至硕龙高速公路第一标段上跨南昆客专、南昆铁路立交工程方案设计安全评估", "d": "两处安评审核，形成审核意见并安排现场汇报"}, {"y": 2023, "c": "安评", "t": "信阳市龙江路立交桥雨水泵站综合改造工程涉宁西铁路安全评估", "d": "基坑开挖邻近铁路位移超限，核对报告与监测数据并两次修改模型"}, {"y": 2023, "c": "安评", "t": "汾湖站蓄车场及附属配套工程涉铁安全风险评估服务", "d": "100×300m、深9m大基坑邻近通苏嘉高铁无砟桥梁段，反复验算与参数试算；按专家意见修改并按新方案复核"}, {"y": 2023, "c": "安评", "t": "天津至潍坊高速铁路滨海南特大桥上跨南港铁路安全评估", "d": "双幅转体上跨普铁路基，滨海新区地质条件差，组织召开前期评审会"}, {"y": 2023, "c": "安评", "t": "衡昔高速上跨京广高铁和京广铁路交叉工程咨询及安全影响评价", "d": "整幅转体上跨无砟路基段与普速路基段，接近限值条件下优化参数试算并补充对比方案计算"}, {"y": 2023, "c": "安评", "t": "省道S222廊坊至大城公路下穿津保铁路立交桥工程咨询及安全评估", "d": "桩板结构下穿高铁桥梁段，含投标技术文件与报告更新"}, {"y": 2023, "c": "安评", "t": "西部陆海新通道（平陆）运河1、2标段近黎钦铁路五处节点安全评估、涉铁专题", "d": "负责企石枢纽2个运河航道模型计算与报告，补充地下水位下降对铁路的影响计算；四次赴南宁铁路局汇报，指导设计院修改设计方案"}, {"y": 2023, "c": "安评", "t": "芜湖市徽州路快速化工程下穿芜湖轨道交通2号线一期工程安全性评价", "d": "大基坑下穿单轨桥，安全评估审查与数值反算，按专家意见多次修改"}, {"y": 2023, "c": "安评", "t": "钦北线改建工程方案设计安全风险性评估报告", "d": "补充缺失上跨安评内容，赴铁路局对接并按审查意见修改报告格式与内容"}, {"y": 2023, "c": "安评", "t": "中华大街快速连通工程下穿京广石太高速联络线、石太客专、石家庄西环线立交防护及防洪墙工程安评", "d": "审核外单位安评报告与模型，形成审核意见"}, {"y": 2023, "c": "科研", "t": "研2020-18 工程下穿高铁桥梁变形及模型修正研究（科研结题）", "d": "完成两处共四个 PLAXIS 模型计算验证与参数修正，结合怀安、张家口监测报告形成最终修正参数；完成阶段报告、结题报告与论文核心章节"}, {"y": 2023, "c": "设计", "t": "南防铁路定测桥梁组长、武梅铁路十处工点初步设计", "d": "负责定测桥梁组工作；参与武梅铁路十处工点初步设计并三遍提数量"}, {"y": 2023, "c": "设计", "t": "成达万达遂段涪江桥钢-混过渡段钢筋图施工图设计", "d": "完成钢-混结合段钢筋图5张"}, {"y": 2023, "c": "咨询", "t": "京雄高速公路支线义和庄枢纽至京港澳高速段京广高铁跨线桥（K44+972）施工图设计审核", "d": "（80+80）m T构抗震计算（E1反应谱、E2时程延性分析）、基坑计算、主体静力、下部结构与转体系统计算及图纸审查"}, {"y": 2023, "c": "安评", "t": "当阳市北绕城线公路下穿沪渝蓉高铁立交工程、邯郸永年区洺河龙泉缓洪工程、京雄商高铁邻近雄安动走线等安评", "d": "多项涉铁安全评估计算与报告编制"}, {"y": 2023, "c": "监测", "t": "成达万渠江特大桥健康监测设计方案复核", "d": "监测方案复核与多项监测报告审核"}, {"y": 2022, "c": "设计", "t": "成达万铁路项目施工图——嘉陵江斜拉桥索梁、索塔局部分析", "d": "运用 ABAQUS、FEA 软件重新建模，建立实体模型并考虑钢束计算，提出局部计算应力供绘图依据，出图15张"}, {"y": 2022, "c": "监测", "t": "20211217长隆监测方案编写和风险评价等级", "d": "编制项目监测方案与风险评价等级"}, {"y": 2022, "c": "安评", "t": "濮阳市龙泽路、锦湖路、绿城路下穿郑济高铁立交工程安全评估", "d": "涉铁安全评估计算、报告编制与审核"}, {"y": 2022, "c": "安评", "t": "兴桂路（金桥路—甘泉路）工程下穿贵南铁路段方案设计安全风险性评估报告", "d": "方案设计阶段安全风险性评估报告审核"}, {"y": 2022, "c": "咨询", "t": "大伙房水库输水二期二步工程专审", "d": "西南交大涉铁工程专项审核"}, {"y": 2022, "c": "咨询", "t": "华能吉林发电有限公司长春热电厂兰家污水处理厂至电厂中水改造工程涉铁工程专审", "d": "西南交大涉铁工程专项审核"}, {"y": 2022, "c": "安评", "t": "天津Z2线渤春区间下穿蓟港铁路、线上跨中海货运专用线方案设计及信阳市北环路跨越京广、宁西铁路安评", "d": "涉铁安全评估与方案设计审核"}, {"y": 2022, "c": "安评", "t": "天津市杨柳青水厂原水管线工程（施工二标）下穿京津联络线顶管工程涉铁工程安评", "d": "顶管下穿涉铁工程安评编制与审核"}, {"y": 2022, "c": "设计", "t": "平罗洲 PLAXIS 实体验算", "d": "PLAXIS 三维实体有限元验算"}, {"y": 2022, "c": "咨询", "t": "平陆运河工程钦州城区段航道工程近邻铁路可行性研判", "d": "涉铁条件与工程可行性技术研判"}, {"y": 2021, "c": "安评", "t": "下花园滨河西路方案下穿京包铁路安全评估", "d": "北京铁路局管项目，先后计算近十版模型，从方案位置、位移控制到基坑处理方式反复优化，最终满足零位移控制要求"}, {"y": 2021, "c": "安评", "t": "明渠下穿崇礼铁路方案分幅下穿数值计算", "d": "按路局要求对原方案及多个平移方案逐一比选计算，确定合理下穿位置并出具计算书"}, {"y": 2021, "c": "安评", "t": "北京轨道交通13号线扩能提升工程13A线西二旗站~新龙泽站区间盾构接收井及矿山法改盾构法安全评估", "d": "二十余米深四道支撑接收井施工影响评估；下穿方式变更后重新定义工况与模型并多次验算"}, {"y": 2021, "c": "安评", "t": "岳阳市胥家桥综合物流园海泰路下穿蒙华铁路安全性评价报告", "d": "项目负责人；统筹资料审查、编制思路、外部沟通、模型计算与报告编写全流程"}, {"y": 2021, "c": "安评", "t": "广州市花都区大迳河综合整治工程下穿广清城际铁路安全评估", "d": "项目负责人；完成安全评估全流程"}, {"y": 2021, "c": "安评", "t": "承德市滦平县皂沟河道内供热主管网迁移工程既有桥梁沉降评估", "d": "项目负责人；联合航遥院、业主及工务段制定现场测量方案并踏勘"}, {"y": 2021, "c": "安评", "t": "张家口宣化区河道下穿安评、张家口供热工程下穿京包客专顶管燃气安评、阜淮城际安评", "d": "弯曲河道建模与大体积土卸载计算；临时保通路固结计算中结合实测值、理正计算与有限元对比"}, {"y": 2021, "c": "安评", "t": "濮阳安评S219道路总体及濮阳后三条路涉铁安全评估", "d": "配合完成濮阳道路安全评估总体及分项评估"}, {"y": 2021, "c": "设计", "t": "清远大道并行广清北延线项目设计、松山湖项目方案比选", "d": "运用有限元工具开展多地点方案合理性比选"}, {"y": 2021, "c": "设计", "t": "成达万铁路初步设计鉴修与施工图设计", "d": "三个大桥特大桥调整孔跨、20座桥梁同精度比较方案孔跨布置、8座桥修改提数量，完成10个工点施工图及咨询稿"}, {"y": 2021, "c": "设计", "t": "柳梧铁路初步设计3座桥梁及郑济铁路桥墩施工图", "d": "刚构桥、连续梁等桥型设计，岩溶处理数量统计；郑济铁路桥墩钢筋图多次变更与施工对比把控"}, {"y": 2021, "c": "设计", "t": "隆叙扩能施桥-11 DK53+213.00 公路桥设计", "d": "地质资料不全条件下完成咨询稿、咨询确认稿与最终施工图三阶段设计"}];
+        let state = { year: 'all', cat: 'all', q: '' };
+
+        const listEl = document.getElementById('ledgerList');
+        const metaEl = document.getElementById('ledgerMeta');
+        const searchEl = document.getElementById('ledgerSearch');
+
+        function esc(s) {
+            return s.replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+        }
+
+        function render() {
+            const q = state.q.trim().toLowerCase();
+            const items = PROJECTS.filter(p =>
+                (state.year === 'all' || String(p.y) === state.year) &&
+                (state.cat === 'all' || p.c === state.cat) &&
+                (!q || (p.t + ' ' + p.d + ' ' + p.y).toLowerCase().includes(q))
+            );
+            metaEl.textContent = '共收录 ' + PROJECTS.length + ' 项，当前显示 ' + items.length + ' 项';
+            if (!items.length) {
+                listEl.innerHTML = '<div class="empty-tip">没有匹配的项目，试试更换筛选条件或关键词。</div>';
+                return;
+            }
+            listEl.innerHTML = items.map(p =>
+                '<div class="ledger-item">' +
+                  '<div class="ledger-head">' +
+                    '<span class="ledger-year">' + p.y + '</span>' +
+                    '<span class="ledger-cat">' + esc(p.c) + '</span>' +
+                    '<span class="ledger-name">' + esc(p.t) + '</span>' +
+                  '</div>' +
+                  '<div class="ledger-desc">' + esc(p.d) + '</div>' +
+                '</div>'
+            ).join('');
+        }
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const isYear = btn.dataset.year !== undefined;
+                const key = isYear ? 'year' : 'cat';
+                const val = isYear ? btn.dataset.year : btn.dataset.cat;
+                state[key] = val;
+                document.querySelectorAll('.filter-btn[data-' + (isYear ? 'year' : 'cat') + ']').forEach(b =>
+                    b.classList.toggle('active', b === btn));
+                render();
+            });
+        });
+
+        searchEl.addEventListener('input', e => { state.q = e.target.value; render(); });
+        render();
+    </script>
 </body>
 </html>
