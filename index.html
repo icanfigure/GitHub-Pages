@@ -59,6 +59,36 @@
         .cat-chip b { color: #1e3c72; margin-left: 4px; }
         .summary-note { color: #888; font-size: 0.82rem; line-height: 1.7; margin-top: 12px; }
 
+        /* 综合业务能力 */
+        .ability-lead { background: linear-gradient(135deg,#1e3c72,#2a5298); color:#fff; padding:18px 22px; border-radius:8px; margin-bottom:14px; box-shadow:0 2px 10px rgba(0,0,0,0.08); }
+        .ability-lead h3 { font-size:1.15rem; margin-bottom:8px; }
+        .ability-lead p { font-size:0.94rem; opacity:0.95; line-height:1.75; }
+        .ability-lead .lead-stats { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
+        .ability-lead .lead-stat { background:rgba(255,255,255,0.16); border:1px solid rgba(255,255,255,0.25); border-radius:6px; padding:6px 12px; font-size:0.85rem; }
+        .ability-lead .lead-stat b { font-size:1.05rem; margin-right:4px; }
+        .ability-dual { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:14px; margin-bottom:14px; }
+        .ability-card { background:#fff; border-radius:8px; padding:18px 20px; box-shadow:0 2px 10px rgba(0,0,0,0.06); border-top:4px solid #2980b9; }
+        .ability-card.alt { border-top-color:#c9972c; }
+        .ability-card h3 { font-size:1.1rem; color:#1e3c72; margin-bottom:4px; }
+        .ability-card .ability-sub { color:#888; font-size:0.85rem; margin-bottom:12px; }
+        .ability-card ul { list-style:none; }
+        .ability-card li { position:relative; padding-left:16px; margin:7px 0; color:#555; font-size:0.92rem; line-height:1.6; }
+        .ability-card li::before { content:''; position:absolute; left:0; top:9px; width:6px; height:6px; border-radius:50%; background:#2980b9; }
+        .ability-card.alt li::before { background:#c9972c; }
+        .ability-card li b { color:#1e3c72; }
+        .ability-card .ability-rep { margin-top:12px; padding-top:10px; border-top:1px dashed #e0e6ed; color:#666; font-size:0.86rem; line-height:1.7; }
+        .chain-box { background:#fff; border-radius:8px; padding:18px 20px; box-shadow:0 2px 10px rgba(0,0,0,0.06); margin-bottom:14px; }
+        .chain-box .summary-title { margin-bottom:10px; }
+        .chain-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; }
+        .chain-item { background:#f4f8fb; border-left:3px solid #2980b9; border-radius:5px; padding:10px 12px; }
+        .chain-item:nth-child(even) { border-left-color:#c9972c; background:#fffcf5; }
+        .chain-step { font-weight:bold; color:#1e3c72; font-size:0.92rem; margin-bottom:4px; }
+        .chain-detail { color:#666; font-size:0.83rem; line-height:1.55; }
+        .tool-strip { background:#fff; border-radius:8px; padding:14px 18px; box-shadow:0 2px 10px rgba(0,0,0,0.06); }
+        .tool-strip .summary-title { margin-bottom:8px; }
+        .tool-strip .tool-line { color:#666; font-size:0.9rem; line-height:1.8; }
+        .tool-strip .tool-line b { color:#1e3c72; }
+
         /* 时间线 */
         .timeline { position: relative; padding-left: 30px; }
         .timeline::before { content: ''; position: absolute; left: 8px; top: 0; bottom: 0; width: 2px; background: #dfe6e9; }
@@ -141,20 +171,20 @@
                 <div class="profile-avatar">👤</div>
                 <div class="profile-info">
                     <h1>孙智道</h1>
-                    <div class="profile-title">工程师 · 桥梁设计 / 涉铁安全评估 / 有限元分析</div>
+                    <div class="profile-title">工程师 · 铁路桥梁设计与涉铁工程双线发展 · 有限元分析与自主研发</div>
                     <div class="profile-contact">
                         <span>📍 中铁工程设计咨询集团有限公司 · 桥梁院</span>
                         <span>📧 sunzhidao@hotmail.com</span>
                         <span>📱 17600187255</span>
                     </div>
                     <div class="profile-tags">
-                        <span class="profile-tag">桥梁工程</span>
-                        <span class="profile-tag">涉铁安评</span>
-                        <span class="profile-tag">有限元分析</span>
-                        <span class="profile-tag">PLAXIS 3D</span>
-                        <span class="profile-tag">MIDAS / ABAQUS</span>
+                        <span class="profile-tag">铁路主体设计</span>
+                        <span class="profile-tag">涉铁工程设计与安评</span>
+                        <span class="profile-tag">可研—初设—施工图—配施</span>
+                        <span class="profile-tag">PLAXIS 3D / MIDAS / ABAQUS</span>
+                        <span class="profile-tag">桥渡水文与自研软件</span>
                         <span class="profile-tag">检测工程师</span>
-                        <span class="profile-tag">MIDAS磐石计划银奖</span>
+                        <span class="profile-tag">科技进步奖一等奖</span>
                     </div>
                 </div>
             </div>
@@ -164,6 +194,7 @@
     <!-- 导航 -->
     <nav class="nav">
         <ul class="nav-links">
+            <li><a href="#competency">综合能力</a></li>
             <li><a href="#career">履历总览</a></li>
             <li><a href="#overview">年度概览</a></li>
             <li><a href="#education">教育背景</a></li>
@@ -181,6 +212,66 @@
 
     <!-- 主内容区 -->
     <main class="container">
+        <!-- 综合业务能力 -->
+        <section class="section" id="competency">
+            <div class="section-title">
+                <div class="section-icon">🧩</div>
+                <h2>综合业务能力 · 铁路设计与涉铁设计全面发展</h2>
+            </div>
+            <div class="ability-lead">
+                <h3>以铁路主体设计为根基，以涉铁工程设计与安全评估为专长</h3>
+                <p>自 2018 年入职桥梁院以来，长期同时承担<b>铁路主体桥梁设计</b>与<b>涉铁工程专项设计/安全评估</b>两条业务线，贯通「前期方案—定测—初步设计—施工图—施工配合」与「涉铁安评—咨询审核—监测检测—科研与工具研发」，既能独立完成高铁、普铁、城轨桥梁全阶段设计与计算，也能牵头组织复杂涉铁节点从方案论证到铁路局上会审查的全流程交付。</p>
+                <div class="lead-stats">
+                    <span class="lead-stat"><b>44</b>项 铁路及涉铁专项设计（台账登记）</span>
+                    <span class="lead-stat"><b>152</b>项 涉铁安评 / 咨询审核 / 监测</span>
+                    <span class="lead-stat"><b>9</b>年 2018—2026 持续工程实践</span>
+                    <span class="lead-stat"><b>1</b>项 工程建设科学技术进步奖一等奖</span>
+                </div>
+            </div>
+            <div class="ability-dual">
+                <div class="ability-card">
+                    <h3>主线一 · 铁路主体设计</h3>
+                    <div class="ability-sub">全阶段 · 全桥型 · 兼顾现场施工配合</div>
+                    <ul>
+                        <li><b>设计阶段完整</b>：覆盖预可研/可研、定测、初步设计、施工图与施工配合；担任南防铁路定测桥梁组长，承担成达万、龙龙、武梅、南防等高铁项目多工点设计及数量提报。</li>
+                        <li><b>桥型与构件齐全</b>：连续梁、连续刚构、T 构、斜拉桥索梁索塔、钢—混结合段、装配式桥墩、U 型槽、涵洞接长与铁路专用线；完成孔跨布置、钢筋图、工程数量与概算编制。</li>
+                        <li><b>专项计算能力</b>：桥渡水文与冲刷计算、百年设计水位推算、盘扣支架与模板检算、抗震反应谱与时程分析，以及岩溶、黄土、大跨复杂工况三维有限元验算。</li>
+                        <li><b>现场服务与质量把控</b>：开展现场技术交底与营业线施工配合，针对设计变更与施工现场反复比对校核，保障图纸可实施性。</li>
+                    </ul>
+                    <div class="ability-rep"><b>代表工程</b>：成达万铁路（23 座工点桥及涪江钢—混过渡段、嘉陵江斜拉桥局部分析）｜龙龙铁路武梅段（初设 10 座、施工图 7 座）｜郑济高铁 350km/h 双线全预制装配式桥墩｜温福双 56m 连续梁｜梅龙 95+160+95m 连续刚构｜晋庄铁路专用线初步设计修编｜文蒙涵洞接长专项计算</div>
+                </div>
+                <div class="ability-card alt">
+                    <h3>主线二 · 涉铁工程设计与安全评估</h3>
+                    <div class="ability-sub">下穿 / 上跨 / 邻近营业线 · 全流程技术闭环</div>
+                    <ul>
+                        <li><b>工点类型全覆盖</b>：顶管、拉管、方涵、U 槽、盾构下穿；转体连续梁、T 构、斜拉桥上跨；邻近铁路深大基坑、河道治理与堤防加固，以及长输供热、燃气、电力管网与风电集电线路穿越。</li>
+                        <li><b>计算与评估闭环</b>：前期方案对接与优缺点比选 → PLAXIS 3D / MIDAS / ABAQUS 建模计算 → 安全评估报告与专业审核 → 铁路局上会汇报 → 施工图审核 → 第三方监测方案与周月报。</li>
+                        <li><b>变形与安全控制</b>：既有线沉降与水平位移控制、地层损失模拟、监测数据反演与模型参数修正、洪水冲刷与水位校核、支护与加固方案多轮优化。</li>
+                        <li><b>项目统筹与审查</b>：作为牵头单位指导路外设计院、组织专题会议；承担自签设计复核与专审、一主二副/一主三副投标文件技术编制，并以实操带教培养新人。</li>
+                    </ul>
+                    <div class="ability-rep"><b>代表工程</b>：阜蒙宿铁路接轨安全评估总报告｜京雄高速跨京广高铁 K44+972（分幅转体，集团优秀工程咨询成果二等奖排序 1）｜平陆运河近黎钦铁路五处节点｜天津轨道交通 Z2 线涉铁节点｜昌平 6 处河道综合治理｜北三环西路 23 号邻近京包客专｜沙河电厂长输供热管网｜G25 长深高速 5 处涉铁工程</div>
+                </div>
+            </div>
+            <div class="chain-box">
+                <div class="summary-title">全链条业务覆盖 · 从前期论证到交付与运维支持</div>
+                <div class="chain-grid">
+                    <div class="chain-item"><div class="chain-step">① 前期与可研</div><div class="chain-detail">涉铁节点筛查、方案比选、工程投资估算、接轨安全评估</div></div>
+                    <div class="chain-item"><div class="chain-step">② 定测与初设</div><div class="chain-detail">定测桥梁组织、孔跨与水文计算、初设图纸与工程数量</div></div>
+                    <div class="chain-item"><div class="chain-step">③ 施工图与配施</div><div class="chain-detail">钢筋图及专项设计、概算、技术交底与营业线施工配合</div></div>
+                    <div class="chain-item"><div class="chain-step">④ 安全评估</div><div class="chain-detail">下穿/上跨/邻近建模计算、报告编制、专审与铁路局上会</div></div>
+                    <div class="chain-item"><div class="chain-step">⑤ 咨询与审核</div><div class="chain-detail">施工图审核、安评复核、计算书审查与审查意见汇总</div></div>
+                    <div class="chain-item"><div class="chain-step">⑥ 监测与检测</div><div class="chain-detail">第三方监测方案、周报月报、既有线变形评估与仪器管理</div></div>
+                    <div class="chain-item"><div class="chain-step">⑦ 投标与统筹</div><div class="chain-detail">技术文件编制、牵头设计院协调、涉铁流程手续对接</div></div>
+                    <div class="chain-item"><div class="chain-step">⑧ 科研与工具</div><div class="chain-detail">科研课题结题、桥渡水文计算软件与 PLAXIS 插件自研</div></div>
+                </div>
+            </div>
+            <div class="tool-strip">
+                <div class="summary-title">技术工具与能力佐证</div>
+                <div class="tool-line"><b>结构与分析</b>：PLAXIS 2D/3D、MIDAS Civil / GTS、ABAQUS、ANSYS、SAP2000、桥博、理正、OpenSees / FEA、Python / MATLAB / ParaView；兼具体验丰富的桥渡水文与岩土参数反演实践。</div>
+                <div class="tool-line"><b>资质与荣誉</b>：工程师、检测工程师；中国施工企业管理协会工程建设科学技术进步奖一等奖、Bentley 耀杰仿真星辰奖 PLAXIS 最佳应用奖、MIDAS 磐石计划银奖、集团公司优秀工程咨询成果二等奖（排序 1），并多次承担院内及行业涉铁有限元培训。</div>
+            </div>
+        </section>
+
         <!-- 履历总览与数据汇总 -->
         <section class="section" id="career">
             <div class="section-title">
@@ -220,7 +311,7 @@
                     <span class="cat-chip">软件 <b>2</b></span>
                     <span class="cat-chip">管理 <b>2</b></span>
                     </div>
-                    <div class="summary-note">数据依据 2018—2026 年度工时提报与年度考核材料整理，覆盖安全评估、桥梁设计、技术咨询、监测、投标、科研与软件研发；其中安评 121 项、设计 44 项、咨询 26 项。</div>
+                    <div class="summary-note">数据依据 2018—2026 年度工时提报与年度考核材料整理，涵盖铁路主体设计、涉铁专项设计、安全评估、咨询审核、监测、投标、科研与软件研发；其中安评 121 项、设计 44 项、咨询 26 项，体现「铁路设计 + 涉铁设计」双线并进的业务结构。</div>
                 </div>
             </div>
         </section>
@@ -236,10 +327,12 @@
                 <div class="stat-card"><div class="stat-num">50</div><div class="stat-label">2026年安全评估</div></div>
                 <div class="stat-card"><div class="stat-num">7</div><div class="stat-label">2026年咨询审核</div></div>
                 <div class="stat-card"><div class="stat-num">10+</div><div class="stat-label">2026年投标项目</div></div>
+                <div class="stat-card"><div class="stat-num">44</div><div class="stat-label">铁路及涉铁专项设计</div></div>
+                <div class="stat-card"><div class="stat-num">152</div><div class="stat-label">涉铁安评 · 咨询 · 监测</div></div>
                 <div class="stat-card"><div class="stat-num">211</div><div class="stat-label">台账收录项目（2018—2026）</div></div>
                 <div class="stat-card"><div class="stat-num">0</div><div class="stat-label">2026年业主投诉</div></div>
             </div>
-            <div class="stat-note">项目台账依据 2018—2026 年度述职及项目工作量提报材料整理，仅展示技术成果与工作内容。</div>
+            <div class="stat-note">项目台账依据 2018—2026 年度述职及项目工作量提报材料整理，按登记类别统计，仅展示技术成果与工作内容。</div>
         </section>
 
         <!-- 教育背景 -->
@@ -306,7 +399,34 @@
                 <div class="section-icon">🏗️</div>
                 <h2>代表项目</h2>
             </div>
-            <span class="group-label">设计负责人 · 主持</span>
+            <span class="group-label">铁路主体设计 · 全阶段</span>
+            <div class="feature-list" style="margin-top:10px;">
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">新建成都至达州至万州铁路</span><span class="feature-cat">定测·可研·初设·施工图·配施</span></div>
+                        <div class="feature-desc">定测承担桥涵水文与测绘，初设、施工图共完成23座工点桥设计，参与涪江主桥钢混结合段、嘉陵江斜拉桥索梁索塔局部计算，并承担达州配施。</div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">新建龙岩至龙川铁路武平至梅州段</span><span class="feature-cat">初步设计·施工图设计</span></div>
+                        <div class="feature-desc">完成初设10座、施工图7座工点桥设计（含陡坡、岩溶大跨特殊工点），同期完成工点数目最多。</div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">郑州至济南铁路濮阳至省界段 — 时速350公里双柱式桥墩</span><span class="feature-cat">桥梁设计</span></div>
+                        <div class="feature-desc">负责桥墩有限元计算与设计，首创高烈度350km/h双线高铁桥梁全预制装配体系并规模化应用。</div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">首都航天机械有限公司新建晋庄铁路专用线工程</span><span class="feature-cat">定测·初步设计</span></div>
+                        <div class="feature-desc">黄土地区，含高墩、T构、小曲线半径、环境保护区等复杂工况，完成桥梁专业初步设计修编并协调多专业。</div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">温福双56m连续梁设计及现场技术交底与施工配合</span><span class="feature-cat">连续梁设计·营业线施工配合</span></div>
+                        <div class="feature-desc">系统梳理铁路连续梁设计流程与规范体系，开展现场技术交底与营业线施工配合。</div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">文蒙涵洞接长工程专项有限元计算</span><span class="feature-cat">专项设计计算 · PLAXIS 3D</span></div>
+                        <div class="feature-desc">建立三维有限元模型，完成加支撑/加斜撑/底部支撑等多支护方案比选与参数优化，确定325mm双层钢筋混凝土桩方案并配合现场试验。</div>
+                    </div>
+            </div>
+            <span class="group-label" style="background:#a9791c;">涉铁工程设计与安全评估 · 全流程</span>
             <div class="feature-list" style="margin-top:10px;">
                     <div class="feature-card">
                         <div class="feature-head"><span class="feature-title">新建阜阳至蒙城至宿州（淮北）铁路 — 全线涉既有铁路安全评估</span><span class="feature-cat">安全评估 · 安徽省重点项目</span></div>
@@ -317,16 +437,16 @@
                         <div class="feature-desc">铁路局首次同意公路桥分幅转体上跨高铁，解决转体墩位、分幅/整幅比选、既有铁路位移控制与坠落物风险，采用MIDAS Civil、桥博计算。</div>
                     </div>
                     <div class="feature-card">
+                        <div class="feature-head"><span class="feature-title">G25长深高速上跨下穿京哈、唐曹、津山、津秦铁路及唐包铁路并行段</span><span class="feature-cat">安全评估 · 5处涉铁节点</span></div>
+                        <div class="feature-desc">（76+130+76）m预应力混凝土转体连续梁计算；桩板方案与路基方案比选及单独上会；并行段按新资料修改模型与报告。</div>
+                    </div>
+                    <div class="feature-card">
                         <div class="feature-head"><span class="feature-title">沙河电厂至祥和大街长输供热管网工程</span><span class="feature-cat">方案安评·施工图审核</span></div>
                         <div class="feature-desc">一处U槽、两处顶管下穿、一处钢结构桥梁上跨，配合业主三次出文件，涉及南水北调专题协调；单项目工作量相当于四处安评与咨询。</div>
                     </div>
                     <div class="feature-card">
                         <div class="feature-head"><span class="feature-title">昌平区6处河道综合治理涉铁工程</span><span class="feature-cat">安全评估 · 重难点项目群</span></div>
                         <div class="feature-desc">北沙河、南沙河、关沟河、辛店一道河等节点邻近京张、京包等铁路；补充洪水冲刷计算与水位校核，指导路外单位专项设计并多次上会汇报。</div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-head"><span class="feature-title">首都航天机械有限公司新建晋庄铁路专用线工程</span><span class="feature-cat">定测·初步设计</span></div>
-                        <div class="feature-desc">黄土地区，含高墩、T构、小曲线半径、环境保护区等复杂工况，完成桥梁专业初步设计修编并协调多专业。</div>
                     </div>
                     <div class="feature-card">
                         <div class="feature-head"><span class="feature-title">天津市轨道交通Z2线一期涉铁节点工程</span><span class="feature-cat">咨询·安全评估 · 天津市重点工程</span></div>
@@ -339,22 +459,6 @@
                     <div class="feature-card">
                         <div class="feature-head"><span class="feature-title">北京市海淀区北三环西路23号项目邻近京包客专/京张高铁工程</span><span class="feature-cat">安全评估·第三方监测</span></div>
                         <div class="feature-desc">深大基坑邻近高铁隧道段，作为牵头单位指导路外设计院补充工况计算、负责涉铁流程手续对接，并多次组织监测汇报。</div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-head"><span class="feature-title">文蒙涵洞接长工程专项有限元计算</span><span class="feature-cat">PLAXIS 3D · 现场工期控制项目</span></div>
-                        <div class="feature-desc">建立三维有限元模型，完成加支撑/加斜撑/底部支撑等多支护方案比选与参数优化，确定325mm双层钢筋混凝土桩方案并配合现场试验。</div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-head"><span class="feature-title">新建成都至达州至万州铁路</span><span class="feature-cat">定测·可研·初设·施工图·配施</span></div>
-                        <div class="feature-desc">定测承担桥涵水文与测绘，初设、施工图共完成23座工点桥设计，参与涪江主桥钢混结合段、嘉陵江斜拉桥索梁索塔局部计算，并承担达州配施。</div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-head"><span class="feature-title">新建龙岩至龙川铁路武平至梅州段</span><span class="feature-cat">初步设计·施工图设计</span></div>
-                        <div class="feature-desc">完成初设10座、施工图7座工点桥设计（含陡坡、岩溶大跨特殊工点），同期完成工点数目最多。</div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-head"><span class="feature-title">郑州至济南铁路濮阳至省界段 — 时速350公里双柱式桥墩</span><span class="feature-cat">桥梁设计</span></div>
-                        <div class="feature-desc">负责桥墩有限元计算与设计，首创高烈度350km/h双线高铁桥梁全预制装配体系并规模化应用。</div>
                     </div>
             </div>
         </section>
@@ -517,6 +621,21 @@
                         <span class="skill-tag">MIDAS GTS</span>
                         <span class="skill-tag">OpenSees</span>
                         <span class="skill-tag">FEA</span>
+                    </div>
+                </div>
+                <div style="margin-bottom:10px;">
+                    <div style="font-weight:bold;color:#1e3c72;margin-bottom:6px;">业务链条与交付能力</div>
+                    <div class="skills-grid">
+                        <span class="skill-tag">预可研 / 可研 / 方案比选</span>
+                        <span class="skill-tag">定测桥梁组织</span>
+                        <span class="skill-tag">初步设计 / 施工图设计</span>
+                        <span class="skill-tag">铁路连续梁 / 刚构 / T构</span>
+                        <span class="skill-tag">涉铁安全评估与专审</span>
+                        <span class="skill-tag">施工图咨询审核</span>
+                        <span class="skill-tag">第三方监测方案与评估</span>
+                        <span class="skill-tag">营业线施工配合</span>
+                        <span class="skill-tag">铁路局上会汇报</span>
+                        <span class="skill-tag">桥渡水文与冲刷计算</span>
                     </div>
                 </div>
                 <div>
