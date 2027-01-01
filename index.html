@@ -20,6 +20,11 @@
         .profile-contact span { display: flex; align-items: center; gap: 5px; }
         .profile-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
         .profile-tag { background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 15px; font-size: 0.85rem; }
+        .edu-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.22); }
+        .edu-label { font-weight: bold; font-size: 0.95rem; white-space: nowrap; }
+        .edu-items { display: flex; flex-wrap: wrap; gap: 10px; flex: 1; }
+        .edu-item { background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22); padding: 7px 12px; border-radius: 6px; font-size: 0.88rem; }
+        .edu-item span { opacity: 0.82; margin-left: 8px; font-size: 0.82rem; }
 
         /* 导航 */
         .nav { background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); padding: 12px 20px; position: sticky; top: 0; z-index: 100; }
@@ -188,6 +193,13 @@
                     </div>
                 </div>
             </div>
+            <div class="edu-strip">
+                <div class="edu-label">🎓 教育背景</div>
+                <div class="edu-items">
+                    <div class="edu-item"><b>东北大学</b> · 结构工程（桥梁安全评估方向）· 硕士 <span>2015.09 - 2018.01</span></div>
+                    <div class="edu-item"><b>东北大学</b> · 土木工程（大土木方向）· 本科 <span>2011.09 - 2015.06</span></div>
+                </div>
+            </div>
         </div>
     </header>
 
@@ -197,7 +209,6 @@
             <li><a href="#competency">综合能力</a></li>
             <li><a href="#career">履历总览</a></li>
             <li><a href="#overview">年度概览</a></li>
-            <li><a href="#education">教育背景</a></li>
             <li><a href="#experience">工作经历</a></li>
             <li><a href="#projects">代表项目</a></li>
             <li><a href="#ledger">项目台账</a></li>
@@ -333,36 +344,6 @@
                 <div class="stat-card"><div class="stat-num">0</div><div class="stat-label">2026年业主投诉</div></div>
             </div>
             <div class="stat-note">项目台账依据 2018—2026 年度述职及项目工作量提报材料整理，按登记类别统计，仅展示技术成果与工作内容。</div>
-        </section>
-
-        <!-- 教育背景 -->
-        <section class="section" id="education">
-            <div class="section-title">
-                <div class="section-icon">🎓</div>
-                <h2>教育背景</h2>
-            </div>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-header">
-                        <div>
-                            <div class="timeline-title">东北大学</div>
-                            <div class="timeline-company">结构工程（桥梁安全评估方向）· 硕士</div>
-                        </div>
-                        <div class="timeline-date">2015.09 - 2018.01</div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-header">
-                        <div>
-                            <div class="timeline-title">东北大学</div>
-                            <div class="timeline-company">土木工程（大土木方向）· 本科</div>
-                        </div>
-                        <div class="timeline-date">2011.09 - 2015.06</div>
-                    </div>
-                </div>
-            </div>
         </section>
 
         <!-- 工作经历 -->
