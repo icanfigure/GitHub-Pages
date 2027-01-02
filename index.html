@@ -41,12 +41,6 @@
         .section-icon { width: 36px; height: 36px; background: #2980b9; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; }
         .section-title h2 { font-size: 1.35rem; color: #1e3c72; }
 
-        /* 年度概览 */
-        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
-        .stat-card { background: #fff; padding: 18px 14px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); text-align: center; border-top: 3px solid #2980b9; }
-        .stat-num { font-size: 1.8rem; font-weight: bold; color: #1e3c72; line-height: 1.2; }
-        .stat-label { font-size: 0.85rem; color: #666; margin-top: 6px; }
-        .stat-note { font-size: 0.8rem; color: #95a5a6; margin-top: 10px; text-align: center; }
         .career-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 16px; }
         .career-node { background: #fff; padding: 14px 16px; border-radius: 8px; border-top: 3px solid #2980b9; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
         .career-node.highlight { border-top-color: #c9972c; background: linear-gradient(135deg,#fff9ec,#fff); border:1px solid #e8c882; border-left:4px solid #c9972c; }
@@ -159,7 +153,6 @@
             .profile-row { flex-direction: column; text-align: center; }
             .profile-contact { justify-content: center; }
             .timeline-header, .project-header, .feature-head { flex-direction: column; gap: 4px; align-items: flex-start; }
-            .stats-grid { grid-template-columns: repeat(2, 1fr); }
         }
     </style>
 </head>
@@ -203,7 +196,6 @@
         <ul class="nav-links">
             <li><a href="#competency">综合能力</a></li>
             <li><a href="#career">履历总览</a></li>
-            <li><a href="#overview">年度概览</a></li>
             <li><a href="#projects">代表项目</a></li>
             <li><a href="#software">自主研发软件</a></li>
             <li><a href="#achievements">成果与荣誉</a></li>
@@ -336,25 +328,6 @@
                 </div>
                 <div class="summary-note">依据《参与安全评估汇总》169 条明细统计：覆盖自己计算、复核、专审及审核外单位成果等角色；各年明细条目数为 2018:9 / 2019:5 / 2020:24 / 2021:26 / 2022:14 / 2023:14 / 2024:21 / 2025:26 / 2026:30。同一项目可能涉及多个工作角色与多个工点，故项次合计与上方台账项目条目数口径不同。</div>
             </div>
-        </section>
-
-        <!-- 年度概览 -->
-        <section class="section" id="overview">
-            <div class="section-title">
-                <div class="section-icon">📈</div>
-                <h2>年度概览</h2>
-            </div>
-            <div class="stats-grid">
-                <div class="stat-card"><div class="stat-num">70+</div><div class="stat-label">2026年牵头及参与项目</div></div>
-                <div class="stat-card"><div class="stat-num">50</div><div class="stat-label">2026年安全评估</div></div>
-                <div class="stat-card"><div class="stat-num">7</div><div class="stat-label">2026年咨询审核</div></div>
-                <div class="stat-card"><div class="stat-num">10+</div><div class="stat-label">2026年投标项目</div></div>
-                <div class="stat-card"><div class="stat-num">35</div><div class="stat-label">铁路及涉铁专项设计</div></div>
-                <div class="stat-card"><div class="stat-num">176</div><div class="stat-label">涉铁安评 · 咨询 · 监测</div></div>
-                <div class="stat-card"><div class="stat-num">226</div><div class="stat-label">台账收录项目（2018—2026）</div></div>
-                <div class="stat-card"><div class="stat-num">0</div><div class="stat-label">2026年业主投诉</div></div>
-            </div>
-            <div class="stat-note">项目台账依据 2018—2026 年度项目工作量与提报材料整理，按登记类别统计，仅展示技术成果与工作内容。</div>
         </section>
 
         <!-- 代表项目 -->
