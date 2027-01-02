@@ -149,26 +149,22 @@
         .empty-tip { background: #fff; padding: 24px; text-align: center; color: #95a5a6; border-radius: 6px; }
 
         /* 述职 */
-        .review-box { background: #fff; padding: 18px 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
-        .review-box h3 { color: #1e3c72; font-size: 1.05rem; margin: 14px 0 6px; }
-        .review-box h3:first-child { margin-top: 0; }
-        .review-box p, .review-box li { color: #666; font-size: 0.95rem; }
-        .review-box ul { padding-left: 20px; margin-top: 4px; }
-        .review-box li { margin: 4px 0; }
-
         .skills-grid { display: flex; flex-wrap: wrap; gap: 10px; }
         .skill-tag { background: #e8f4f8; color: #2980b9; padding: 6px 14px; border-radius: 20px; font-size: 0.9rem; }
         .pub-list { list-style: none; }
         .pub-item { background: #fff; padding: 13px 16px; margin-bottom: 8px; border-radius: 6px; box-shadow: 0 1px 6px rgba(0,0,0,0.05); }
         .pub-title { color: #1e3c72; margin-bottom: 2px; }
         .pub-meta { color: #666; font-size: 0.9rem; }
-        .award-highlight { display:flex; gap:22px; align-items:center; background:linear-gradient(135deg,#fff9ec,#fff); border:1px solid #e8c882; border-left:5px solid #c9972c; padding:18px 20px; border-radius:8px; box-shadow:0 2px 10px rgba(0,0,0,0.06); margin-bottom:14px; }
-        .award-cert { width:160px; flex:0 0 160px; border-radius:4px; box-shadow:0 2px 8px rgba(0,0,0,0.18); transition:transform .2s; }
+        .ach-group { margin-bottom: 18px; }
+        .ach-title { color: #1e3c72; font-size: 1.08rem; margin: 16px 0 9px; padding-left: 10px; border-left: 4px solid #2a5298; display: flex; align-items: center; gap: 8px; }
+        .ach-title span { color: #888; font-size: 0.85rem; font-weight: normal; }
+        .award-highlight { display:flex; gap:26px; align-items:center; background:linear-gradient(135deg,#fff4d6,#fffdf4 62%,#fff); border:1px solid #e5be63; border-left:6px solid #c9972c; padding:22px 24px; border-radius:10px; box-shadow:0 4px 18px rgba(201,151,44,0.16); margin-bottom:20px; }
+        .award-cert { width:200px; flex:0 0 200px; border-radius:5px; box-shadow:0 3px 12px rgba(0,0,0,0.2); transition:transform .2s; }
         .award-cert:hover { transform:scale(1.03); }
-        .award-badge { display:inline-block; background:#c9972c; color:#fff; font-size:0.8rem; padding:3px 10px; border-radius:20px; margin-bottom:8px; }
-        .award-name { font-size:1.15rem; font-weight:bold; color:#1e3c72; line-height:1.5; margin-bottom:6px; }
-        .award-detail { color:#666; font-size:0.93rem; line-height:1.8; }
-        @media (max-width:680px) { .award-highlight { flex-direction:column; align-items:flex-start; } .award-cert { width:100%; max-width:240px; flex:auto; } }
+        .award-badge { display:inline-block; background:linear-gradient(90deg,#c9972c,#e0b44e); color:#fff; font-size:0.9rem; font-weight:bold; padding:5px 14px; border-radius:20px; margin-bottom:10px; letter-spacing:0.5px; }
+        .award-name { font-size:1.4rem; font-weight:bold; color:#1e3c72; line-height:1.5; margin-bottom:8px; }
+        .award-detail { color:#555; font-size:0.98rem; line-height:1.85; }
+        @media (max-width:680px) { .award-highlight { flex-direction:column; align-items:flex-start; } .award-cert { width:100%; max-width:240px; flex:auto; } .award-name { font-size:1.2rem; } }
         .footer { background: #2c3e50; color: rgba(255,255,255,0.8); padding: 25px 20px; text-align: center; font-size: 0.9rem; }
 
         @media (max-width: 600px) {
@@ -222,12 +218,9 @@
             <li><a href="#overview">年度概览</a></li>
             <li><a href="#experience">工作经历</a></li>
             <li><a href="#projects">代表项目</a></li>
-            <li><a href="#review">年度述职</a></li>
             <li><a href="#software">自主研发软件</a></li>
             <li><a href="#skills">专业技能</a></li>
-            <li><a href="#publications">论文发表</a></li>
-            <li><a href="#patents">专利成果</a></li>
-            <li><a href="#awards">荣誉奖项</a></li>
+            <li><a href="#achievements">成果与荣誉</a></li>
             <li><a href="#ledger">项目台账</a></li>
         </ul>
     </nav>
@@ -398,7 +391,7 @@
                 <div class="stat-card"><div class="stat-num">226</div><div class="stat-label">台账收录项目（2018—2026）</div></div>
                 <div class="stat-card"><div class="stat-num">0</div><div class="stat-label">2026年业主投诉</div></div>
             </div>
-            <div class="stat-note">项目台账依据 2018—2026 年度述职及项目工作量提报材料整理，按登记类别统计，仅展示技术成果与工作内容。</div>
+            <div class="stat-note">项目台账依据 2018—2026 年度项目工作量与提报材料整理，按登记类别统计，仅展示技术成果与工作内容。</div>
         </section>
 
         <!-- 工作经历 -->
@@ -496,33 +489,6 @@
                         <div class="feature-head"><span class="feature-title">北京市海淀区北三环西路23号项目邻近京包客专/京张高铁工程</span><span class="feature-cat">安全评估·第三方监测</span></div>
                         <div class="feature-desc">深大基坑邻近高铁隧道段，作为牵头单位指导路外设计院补充工况计算、负责涉铁流程手续对接，并多次组织监测汇报。</div>
                     </div>
-            </div>
-        </section>
-
-        <!-- 年度述职 -->
-        <section class="section" id="review">
-            <div class="section-title">
-                <div class="section-icon">📋</div>
-                <h2>年度述职摘要</h2>
-            </div>
-            <div class="review-box">
-                <h3>2026 年度 · 生产攻坚与技术赋能</h3>
-                <ul>
-                    <li><b>涉铁安评与咨询</b>：作为项目负责人统筹涉铁安全评估、施工图咨询及投标技术工作，全年完成安评50项、咨询审核7项、投标10余项，覆盖铁路干线、城际高铁、城市轨道交通，涉及顶管拉管、邻近基坑、上跨桥梁、河道治理等工点类型，按期交付、业主零投诉；以实操带教方式培养新人。</li>
-                    <li><b>涉铁设计与监测</b>：完成晋庄专用线初步设计修编、文蒙涵洞接长专项计算（PLAXIS 3D 多支护方案比选）、房山线阎村车辆段排水干管下穿燕房线方案设计及概算；完成阳泉城市生命线、邢台供水管道隐患消除等专项设计审核，以及唐河治理、北三环基坑等监测方案审核与技术管理。</li>
-                    <li><b>铁路主体设计与专项提升</b>：配合如苏湖、通苏嘉、南防等重点铁路项目开展 PLAXIS 3D 三维有限元计算；结合温福双56m连续梁开展铁路连续梁设计与现场技术交底、营业线施工配合。</li>
-                    <li><b>AI 赋能自主开发</b>：自主研发桥渡水文计算软件（铁路四大院水文算法、百年设计水位推算、涵洞孔径推荐、多省份地方算法与多年径流流量计算）及 PLAXIS 模型导入小插件，已在院内科研平台与生产中使用。</li>
-                    <li><b>检测业务管理支撑</b>：承担检测五室日常管理支撑，完成8台不合格仪器返厂重校、人员台账与技术履历/资格授权更新、设备借用规则梳理及年度内审等工作。</li>
-                    <li><b>荣誉成果</b>：作为获奖者获中国施工企业管理协会「工程建设科学技术进步奖」一等奖（《高速铁路桥梁下部结构装配化关键技术与应用》，证书号 2026-J-1-008-R19）。</li>
-                </ul>
-                <h3>2018 / 2019 / 2020 / 2021 / 2023 年度 · 能力积累与项目攻坚</h3>
-                <ul>
-                    <li>2018年：入职桥梁院，完成水曹铁路桩板结构下穿津秦客专与京哈铁路、京张铁路下穿京新高速上地斜拉桥、郑州航空港迎宾大道穿越机南城际、焦作东海大道下穿新焦及郑焦铁路、大礼路综合管廊下穿新机场线等安评；完成芜湖轨道交通2号线道岔桥及防护段不等高基坑验算、比亚迪装配式桥墩与大龙河框架墩 ABAQUS 实体验算、崇礼 U 型挡土墙及京张官厅湖科研报告整理。</li>
-                    <li>2019年：完成苏州望虞河拓浚工程与京沪高铁相交段防护加固方案研究（约 37 万单元 PLAXIS 3D 模型）、地铁13A/13B线区间下穿京张高铁西二旗左线特大桥安评（地层损失模拟攻关）、怀安县城北环路/迎宾大道/高铁车站东路等安评、北神树站朝阳港站侧穿京津城际高架桥、岳阳海泰路/树屏路下穿蒙华铁路、广州车辆厂下穿广清城际等安评；完成芜湖轨道交通2号线上跨铁路立交、潍坊单轨 ANSYS 实体验算、郑济装配式桥墩有限元计算、改建迁曹左线跨水曹右线特大桥 U 型槽复核等设计工作。</li>
-                    <li>2020年：独立承担荣乌高速下穿津保高铁、梧州南站临时道路下穿南广铁路、宝坻西环路下穿京唐城际、濮阳昆吾路下穿瓦日铁路、东坝南二街上跨东北环及京沈客专（三方案比选）、郑济铁路引入郑州东站影响评价等涉铁安评；完成成达万铁路 16 处工点桥初设、梅龙连续刚构设计与涪陵专用线路改桥设计。</li>
-                    <li>2021年：完成下花园滨河西路下穿京包铁路（近十版模型、零位移控制）、张家口宣化柳川河下穿京张高铁、北京轨道交通13A线盾构接收井与矿山法改盾构、岳阳海泰路下穿蒙华铁路（负责人）、广州大迳河下穿广清城际（负责人）、怀安县城5处道路管网邻近京包客专等安评；成达万铁路初设鉴修、声屏障调整与施工图10个工点、柳梧铁路3座桥梁、郑济装配式桥墩、隆叙公路桥三阶段设计；兼任检测室设备管理员。结合安评建模实践形成 PLAXIS 命令流模板化建模方法，并开发 DXF 转 PLAXIS 直线命令的小插件，解决线单元导入不闭合问题，为后续自研软件积累起点。</li>
-                    <li>2023年：担任南防铁路定测桥梁组长、武梅铁路十处工点初设；主持/参与平陆运河近黎钦铁路五处节点、汾湖站蓄车场大基坑、衡昔高速、津潍高铁滨海南特大桥、天津Z2线等重难点安评与咨询；完成科研课题《研2020-18 工程下穿高铁桥梁变形及模型修正研究》结题。</li>
-                </ul>
             </div>
         </section>
 
@@ -646,66 +612,18 @@
             </div>
         </section>
 
-        <!-- 论文发表 -->
-        <section class="section" id="publications">
-            <div class="section-title">
-                <div class="section-icon">📝</div>
-                <h2>论文发表</h2>
-            </div>
-            <ul class="pub-list">
-                <li class="pub-item">
-                    <div class="pub-title">Simulation analysis for optimal design of pneumatic bellow actuators for soft-robotic glove</div>
-                    <div class="pub-meta"><em>Biocybernetics and Biomedical Engineering</em> | 第二作者 | SCI二区</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">CONSTITUTIVE SOIL MODEL FOR EMBANKMENT OF RAILWAY FRAME BRIDGE</div>
-                    <div class="pub-meta"><em>International Journal of GEOMATE</em> | 第五作者 | SCI三区</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">邻近高铁桥墩浅基础开挖方式对高铁桥墩变形控制研究</div>
-                    <div class="pub-meta"><em>铁道勘察</em> | 期刊接收，于2027年公开发表</div>
-                </li>
-            </ul>
-        </section>
-
-        <!-- 专利成果 -->
-        <section class="section" id="patents">
+        <!-- 论文 · 专利 · 荣誉成果 -->
+        <section class="section" id="achievements">
             <div class="section-title">
                 <div class="section-icon">🏆</div>
-                <h2>专利成果</h2>
-            </div>
-            <ul class="pub-list">
-                <li class="pub-item">
-                    <div class="pub-title">一种桥梁转体结构及其施工方法</div>
-                    <div class="pub-meta">发明专利 | CN116427258B | 中铁工程设计咨询集团有限公司</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">基于市域线路特征(120Km)跨座式单轨桥梁关键技术</div>
-                    <div class="pub-meta">发明专利 | 中铁工程设计咨询集团有限公司</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">一种跨座式单轨梁桥的制作方法</div>
-                    <div class="pub-meta">实用新型专利 | 中铁工程设计咨询集团有限公司</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">一种钢桁桥梁结构的温度采集系统</div>
-                    <div class="pub-meta">实用新型专利 | 中铁工程设计咨询集团有限公司</div>
-                </li>
-            </ul>
-        </section>
-
-        <!-- 荣誉奖项 -->
-        <section class="section" id="awards">
-            <div class="section-title">
-                <div class="section-icon">🥇</div>
-                <h2>荣誉奖项</h2>
+                <h2>论文 · 专利 · 荣誉成果</h2>
             </div>
             <div class="award-highlight">
                 <a href="assets/award-2026-first-class.jpg" target="_blank" title="点击查看证书原图">
                     <img class="award-cert" src="assets/award-2026-first-class.jpg" alt="中国施工企业管理协会工程建设科学技术进步奖一等奖证书">
                 </a>
                 <div>
-                    <span class="award-badge">省部级 · 一等奖</span>
+                    <span class="award-badge">🏅 省部级 · 一等奖 · 2026</span>
                     <div class="award-name">中国施工企业管理协会 · 工程建设科学技术进步奖（一等奖）</div>
                     <div class="award-detail">
                         项目名称：高速铁路桥梁下部结构装配化关键技术与应用<br>
@@ -714,40 +632,83 @@
                     </div>
                 </div>
             </div>
-            <div style="background:#fff;padding:14px 18px;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,0.06);margin-bottom:10px;">
-                <div style="font-weight:bold;color:#1e3c72;margin-bottom:6px;">科研课题</div>
-                <ul style="padding-left:20px;color:#666;font-size:0.95rem;line-height:1.6;">
-                    <li>牵头中国中铁股份公司引导科研课题《研2020-18 工程下穿高铁桥梁变形及模型修正研究》（课题共同申报人、项目联系人），完成两处共四个PLAXIS模型验证与参数修正、结题报告及论文核心章节</li>
-                    <li>参与《基于市域线路特征(120Km)跨座式单轨桥梁关键技术研究》，据此申请发明专利</li>
-                    <li>参与《研2019-66 长联大跨无砟轨道连续钢桁梁桥施工控制关键技术研究》，据此申请实用新型专利</li>
+            <div class="ach-group">
+                <h3 class="ach-title">🥇 其他荣誉奖项 <span>6 项</span></h3>
+                <ul class="pub-list">
+                    <li class="pub-item">
+                        <div class="pub-title">2026 Bentley 耀杰仿真星辰奖 · PLAXIS最佳应用奖</div>
+                        <div class="pub-meta">Bentley | 2026年</div>
+                    </li>
+                    <li class="pub-item">
+                        <div class="pub-title">2020 中铁设计桥梁院 · PLAXIS最佳应用奖</div>
+                        <div class="pub-meta">Bentley | 2020年</div>
+                    </li>
+                    <li class="pub-item">
+                        <div class="pub-title">京雄高速公路支线京广高铁跨线桥(K44+972)工程咨询与安全评估项目 — 集团公司优秀工程咨询成果奖二等奖(排序1)</div>
+                        <div class="pub-meta">中铁工程设计咨询集团 | 2026年度</div>
+                    </li>
+                    <li class="pub-item">
+                        <div class="pub-title">第七届"联盟杯"铁路工程BIM应用设计组二等奖(排序13)</div>
+                        <div class="pub-meta">成达万铁路嘉陵江桥细部计算 | 联盟杯</div>
+                    </li>
+                    <li class="pub-item">
+                        <div class="pub-title">中国交通运输协会科学技术成果评价证书(中交协评字[2026]第089号)(排序25)</div>
+                        <div class="pub-meta">《高速铁路桥梁下部结构装配化关键技术与应用》</div>
+                    </li>
+                    <li class="pub-item">
+                        <div class="pub-title">2025年MIDAS磐石计划银奖</div>
+                        <div class="pub-meta">MIDAS IT | 2025年 | 个人荣誉</div>
+                    </li>
                 </ul>
             </div>
-            <ul class="pub-list">
-                <li class="pub-item">
-                    <div class="pub-title">2026 Bentley 耀杰仿真星辰奖 · PLAXIS最佳应用奖</div>
-                    <div class="pub-meta">Bentley | 2026年</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">2020 中铁设计桥梁院 · PLAXIS最佳应用奖</div>
-                    <div class="pub-meta">Bentley | 2020年</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">京雄高速公路支线京广高铁跨线桥(K44+972)工程咨询与安全评估项目 — 集团公司优秀工程咨询成果奖二等奖(排序1)</div>
-                    <div class="pub-meta">中铁工程设计咨询集团 | 2026年度</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">第七届"联盟杯"铁路工程BIM应用设计组二等奖(排序13)</div>
-                    <div class="pub-meta">成达万铁路嘉陵江桥细部计算 | 联盟杯</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">中国交通运输协会科学技术成果评价证书(中交协评字[2026]第089号)(排序25)</div>
-                    <div class="pub-meta">《高速铁路桥梁下部结构装配化关键技术与应用》</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">2025年MIDAS磐石计划银奖</div>
-                    <div class="pub-meta">MIDAS IT | 2025年 | 个人荣誉</div>
-                </li>
-            </ul>
+            <div class="ach-group">
+                <h3 class="ach-title">📝 论文发表 <span>3 篇</span></h3>
+                <ul class="pub-list">
+                    <li class="pub-item">
+                        <div class="pub-title">Simulation analysis for optimal design of pneumatic bellow actuators for soft-robotic glove</div>
+                        <div class="pub-meta"><em>Biocybernetics and Biomedical Engineering</em> | 第二作者 | SCI二区</div>
+                    </li>
+                    <li class="pub-item">
+                        <div class="pub-title">CONSTITUTIVE SOIL MODEL FOR EMBANKMENT OF RAILWAY FRAME BRIDGE</div>
+                        <div class="pub-meta"><em>International Journal of GEOMATE</em> | 第五作者 | SCI三区</div>
+                    </li>
+                    <li class="pub-item">
+                        <div class="pub-title">邻近高铁桥墩浅基础开挖方式对高铁桥墩变形控制研究</div>
+                        <div class="pub-meta"><em>铁道勘察</em> | 期刊接收，于2027年公开发表</div>
+                    </li>
+                </ul>
+            </div>
+            <div class="ach-group">
+                <h3 class="ach-title">💡 授权专利 <span>4 项</span></h3>
+                <ul class="pub-list">
+                    <li class="pub-item">
+                        <div class="pub-title">一种桥梁转体结构及其施工方法</div>
+                        <div class="pub-meta">发明专利 | CN116427258B | 中铁工程设计咨询集团有限公司</div>
+                    </li>
+                    <li class="pub-item">
+                        <div class="pub-title">基于市域线路特征(120Km)跨座式单轨桥梁关键技术</div>
+                        <div class="pub-meta">发明专利 | 中铁工程设计咨询集团有限公司</div>
+                    </li>
+                    <li class="pub-item">
+                        <div class="pub-title">一种跨座式单轨梁桥的制作方法</div>
+                        <div class="pub-meta">实用新型专利 | 中铁工程设计咨询集团有限公司</div>
+                    </li>
+                    <li class="pub-item">
+                        <div class="pub-title">一种钢桁桥梁结构的温度采集系统</div>
+                        <div class="pub-meta">实用新型专利 | 中铁工程设计咨询集团有限公司</div>
+                    </li>
+                </ul>
+            </div>
+            <div class="ach-group">
+                <h3 class="ach-title">🔬 科研课题 <span>3 项（牵头 1 项）</span></h3>
+                <div style="background:#fff;padding:14px 18px;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,0.06);">
+                    <ul style="padding-left:20px;color:#666;font-size:0.95rem;line-height:1.6;">
+                        <li>牵头中国中铁股份公司引导科研课题《研2020-18 工程下穿高铁桥梁变形及模型修正研究》（课题共同申报人、项目联系人），完成两处共四个PLAXIS模型验证与参数修正、结题报告及论文核心章节</li>
+                        <li>参与《基于市域线路特征(120Km)跨座式单轨桥梁关键技术研究》，据此申请发明专利</li>
+                        <li>参与《研2019-66 长联大跨无砟轨道连续钢桁梁桥施工控制关键技术研究》，据此申请实用新型专利</li>
+                    </ul>
+                </div>
+            </div>
         </section>
 
         <!-- 项目详细情况（至于页末） -->
