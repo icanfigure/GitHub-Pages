@@ -13,7 +13,8 @@
         .header { background: linear-gradient(135deg, #1e3c72, #2a5298); color: #fff; padding: 50px 20px 40px; }
         .header-container { max-width: 980px; margin: 0 auto; }
         .profile-row { display: flex; align-items: center; gap: 30px; }
-        .profile-avatar { width: 140px; height: 140px; border-radius: 50%; background: rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; font-size: 3rem; flex-shrink: 0; }
+        .profile-avatar { width: 140px; height: 140px; border-radius: 50%; background: rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; font-size: 3rem; flex-shrink: 0; overflow: hidden; border: 3px solid rgba(255,255,255,0.85); box-shadow: 0 8px 24px rgba(0,0,0,0.18); }
+        .profile-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
         .profile-info h1 { font-size: 2rem; margin-bottom: 8px; }
         .profile-title { font-size: 1.1rem; opacity: 0.9; margin-bottom: 15px; }
         .profile-contact { display: flex; flex-wrap: wrap; gap: 15px; font-size: 0.9rem; opacity: 0.85; }
@@ -182,7 +183,7 @@
     <header class="header">
         <div class="header-container">
             <div class="profile-row">
-                <div class="profile-avatar">👤</div>
+                <div class="profile-avatar"><img src="assets/avatar.jpg" alt="孙智道"></div>
                 <div class="profile-info">
                     <h1>孙智道</h1>
                     <div class="profile-title">工程师 · 铁路设计、涉铁设计与软件编程三线发展 · 有限元分析与自主研发</div>
