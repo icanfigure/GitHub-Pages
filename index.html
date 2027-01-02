@@ -62,6 +62,8 @@
         .cat-chips { display: flex; flex-wrap: wrap; gap: 8px; }
         .cat-chip { background: #e8f4f8; color: #2980b9; padding: 6px 12px; border-radius: 20px; font-size: 0.85rem; }
         .cat-chip b { color: #1e3c72; margin-left: 4px; }
+        .cat-chip.gold { background: #fff5dd; color: #a9791c; border: 1px solid #e8c882; }
+        .cat-chip.gold b { color: #8a6212; }
         .summary-note { color: #888; font-size: 0.82rem; line-height: 1.7; margin-top: 12px; }
 
         /* 综合业务能力 */
@@ -211,13 +213,13 @@
             <li><a href="#overview">年度概览</a></li>
             <li><a href="#experience">工作经历</a></li>
             <li><a href="#projects">代表项目</a></li>
-            <li><a href="#ledger">项目台账</a></li>
             <li><a href="#review">年度述职</a></li>
             <li><a href="#software">自主研发软件</a></li>
             <li><a href="#skills">专业技能</a></li>
             <li><a href="#publications">论文发表</a></li>
             <li><a href="#patents">专利成果</a></li>
             <li><a href="#awards">荣誉奖项</a></li>
+            <li><a href="#ledger">项目台账</a></li>
         </ul>
     </nav>
 
@@ -294,6 +296,25 @@
                 <div class="career-node"><div class="career-year">2020.08</div><div class="career-text">取得工程师职称，独立承担涉铁安评全流程与铁路主体结构设计</div></div>
                 <div class="career-node"><div class="career-year">2021—2025</div><div class="career-text">兼任检测室设备管理员；担任南防铁路定测桥梁组长，主持多项重难点涉铁安评、咨询与科研课题</div></div>
                 <div class="career-node highlight"><div class="career-year">2026 · 一等奖</div><div class="career-text">承担检测五室管理支撑；获中国施工企业管理协会工程建设科学技术进步奖一等奖，自研桥渡水文计算软件与 PLAXIS 插件</div></div>
+            </div>
+            <div class="summary-card" style="margin-bottom:14px;">
+                <div class="summary-title">论文 · 专利 · 荣誉成果汇总</div>
+                <div class="cat-chips">
+                    <span class="cat-chip gold">省部级一等奖<b>1 项</b></span>
+                    <span class="cat-chip">其他荣誉奖项<b>6 项</b></span>
+                    <span class="cat-chip">发表 / 接收论文<b>3 篇</b></span>
+                    <span class="cat-chip">SCI 收录论文<b>2 篇</b></span>
+                    <span class="cat-chip">授权专利<b>4 项</b></span>
+                    <span class="cat-chip">发明专利<b>2 项</b></span>
+                    <span class="cat-chip">实用新型专利<b>2 项</b></span>
+                    <span class="cat-chip">科研课题<b>3 项（牵头 1 项）</b></span>
+                    <span class="cat-chip">自研软件<b>2 项</b></span>
+                </div>
+                <div class="summary-note">
+                    <b>重点奖项</b>：中国施工企业管理协会工程建设科学技术进步奖一等奖（《高速铁路桥梁下部结构装配化关键技术与应用》，2026年12月，证书号 2026-J-1-008-R19）；2026 Bentley 耀杰仿真星辰奖 · PLAXIS 最佳应用奖；集团优秀工程咨询成果奖二等奖（排序 1）；2025 MIDAS 磐石计划银奖。<br>
+                    <b>论文</b>：《邻近高铁桥墩浅基础开挖方式对高铁桥墩变形控制研究》（《铁道勘察》接收，2027年公开发表），SCI 二区 1 篇（第二作者）、SCI 三区 1 篇（第五作者）。<br>
+                    <b>专利</b>：发明专利「一种桥梁转体结构及其施工方法」（CN116427258B）、「基于市域线路特征(120Km)跨座式单轨桥梁关键技术」，实用新型专利 2 项。
+                </div>
             </div>
             <div class="summary-grid">
                 <div class="summary-card">
@@ -453,47 +474,6 @@
                         <div class="feature-desc">深大基坑邻近高铁隧道段，作为牵头单位指导路外设计院补充工况计算、负责涉铁流程手续对接，并多次组织监测汇报。</div>
                     </div>
             </div>
-        </section>
-
-        <!-- 项目台账 -->
-        <section class="section" id="ledger">
-            <div class="section-title">
-                <div class="section-icon">🗂️</div>
-                <h2>项目台账（2018—2026）</h2>
-            </div>
-            <div class="filter-bar">
-                <div class="filter-row">
-                    <span class="filter-label">年份</span>
-                    <button class="filter-btn active" data-year="all">全部</button>
-            <button class="filter-btn" data-year="2026">2026</button>
-            <button class="filter-btn" data-year="2025">2025</button>
-            <button class="filter-btn" data-year="2024">2024</button>
-            <button class="filter-btn" data-year="2023">2023</button>
-            <button class="filter-btn" data-year="2022">2022</button>
-            <button class="filter-btn" data-year="2021">2021</button>
-            <button class="filter-btn" data-year="2020">2020</button>
-            <button class="filter-btn" data-year="2019">2019</button>
-            <button class="filter-btn" data-year="2018">2018</button>
-                </div>
-                <div class="filter-row">
-                    <span class="filter-label">类别</span>
-                    <button class="filter-btn active" data-cat="all">全部</button>
-            <button class="filter-btn" data-cat="安评">安评</button>
-            <button class="filter-btn" data-cat="咨询">咨询</button>
-            <button class="filter-btn" data-cat="设计">设计</button>
-            <button class="filter-btn" data-cat="监测">监测</button>
-            <button class="filter-btn" data-cat="投标">投标</button>
-            <button class="filter-btn" data-cat="科研">科研</button>
-            <button class="filter-btn" data-cat="软件">软件</button>
-            <button class="filter-btn" data-cat="管理">管理</button>
-                </div>
-                <div class="filter-row">
-                    <span class="filter-label">检索</span>
-                    <input id="ledgerSearch" class="search-input" type="search" placeholder="输入项目名称、铁路线路或技术关键词，如：京张高铁、PLAXIS、转体…">
-                </div>
-            </div>
-            <div class="ledger-meta" id="ledgerMeta"></div>
-            <div class="ledger-list" id="ledgerList"></div>
         </section>
 
         <!-- 年度述职 -->
@@ -745,6 +725,47 @@
                     <div class="pub-meta">MIDAS IT | 2025年 | 个人荣誉</div>
                 </li>
             </ul>
+        </section>
+
+        <!-- 项目详细情况（至于页末） -->
+        <section class="section" id="ledger">
+            <div class="section-title">
+                <div class="section-icon">🗂️</div>
+                <h2>项目详细情况 · 台账（2018—2026）</h2>
+            </div>
+            <div class="filter-bar">
+                <div class="filter-row">
+                    <span class="filter-label">年份</span>
+                    <button class="filter-btn active" data-year="all">全部</button>
+            <button class="filter-btn" data-year="2026">2026</button>
+            <button class="filter-btn" data-year="2025">2025</button>
+            <button class="filter-btn" data-year="2024">2024</button>
+            <button class="filter-btn" data-year="2023">2023</button>
+            <button class="filter-btn" data-year="2022">2022</button>
+            <button class="filter-btn" data-year="2021">2021</button>
+            <button class="filter-btn" data-year="2020">2020</button>
+            <button class="filter-btn" data-year="2019">2019</button>
+            <button class="filter-btn" data-year="2018">2018</button>
+                </div>
+                <div class="filter-row">
+                    <span class="filter-label">类别</span>
+                    <button class="filter-btn active" data-cat="all">全部</button>
+            <button class="filter-btn" data-cat="安评">安评</button>
+            <button class="filter-btn" data-cat="咨询">咨询</button>
+            <button class="filter-btn" data-cat="设计">设计</button>
+            <button class="filter-btn" data-cat="监测">监测</button>
+            <button class="filter-btn" data-cat="投标">投标</button>
+            <button class="filter-btn" data-cat="科研">科研</button>
+            <button class="filter-btn" data-cat="软件">软件</button>
+            <button class="filter-btn" data-cat="管理">管理</button>
+                </div>
+                <div class="filter-row">
+                    <span class="filter-label">检索</span>
+                    <input id="ledgerSearch" class="search-input" type="search" placeholder="输入项目名称、铁路线路或技术关键词，如：京张高铁、PLAXIS、转体…">
+                </div>
+            </div>
+            <div class="ledger-meta" id="ledgerMeta"></div>
+            <div class="ledger-list" id="ledgerList"></div>
         </section>
 
     </main>
