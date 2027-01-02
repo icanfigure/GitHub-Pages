@@ -75,8 +75,9 @@
         .ability-lead .lead-stats { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
         .ability-lead .lead-stat { background:rgba(255,255,255,0.16); border:1px solid rgba(255,255,255,0.25); border-radius:6px; padding:6px 12px; font-size:0.85rem; }
         .ability-lead .lead-stat b { font-size:1.05rem; margin-right:4px; }
-        .ability-dual { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:14px; margin-bottom:14px; }
-        .ability-card { background:#fff; border-radius:8px; padding:18px 20px; box-shadow:0 2px 10px rgba(0,0,0,0.06); border-top:4px solid #2980b9; }
+        .ability-dual { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+        .ability-card { background:#fff; border-radius:8px; padding:16px 16px; box-shadow:0 2px 10px rgba(0,0,0,0.06); border-top:4px solid #2980b9; }
+        @media (max-width: 860px) { .ability-dual { grid-template-columns: 1fr; } }
         .ability-card.alt { border-top-color:#c9972c; }
         .ability-card.code { border-top-color:#27ae60; }
         .ability-card h3 { font-size:1.1rem; color:#1e3c72; margin-bottom:4px; }
@@ -88,17 +89,6 @@
         .ability-card.code li::before { background:#27ae60; }
         .ability-card li b { color:#1e3c72; }
         .ability-card .ability-rep { margin-top:12px; padding-top:10px; border-top:1px dashed #e0e6ed; color:#666; font-size:0.86rem; line-height:1.7; }
-        .chain-box { background:#fff; border-radius:8px; padding:18px 20px; box-shadow:0 2px 10px rgba(0,0,0,0.06); margin-bottom:14px; }
-        .chain-box .summary-title { margin-bottom:10px; }
-        .chain-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; }
-        .chain-item { background:#f4f8fb; border-left:3px solid #2980b9; border-radius:5px; padding:10px 12px; }
-        .chain-item:nth-child(even) { border-left-color:#c9972c; background:#fffcf5; }
-        .chain-step { font-weight:bold; color:#1e3c72; font-size:0.92rem; margin-bottom:4px; }
-        .chain-detail { color:#666; font-size:0.83rem; line-height:1.55; }
-        .tool-strip { background:#fff; border-radius:8px; padding:14px 18px; box-shadow:0 2px 10px rgba(0,0,0,0.06); }
-        .tool-strip .summary-title { margin-bottom:8px; }
-        .tool-strip .tool-line { color:#666; font-size:0.9rem; line-height:1.8; }
-        .tool-strip .tool-line b { color:#1e3c72; }
 
         /* 时间线 */
         .timeline { position: relative; padding-left: 30px; }
@@ -233,69 +223,46 @@
                 <h2>综合业务能力 · 铁路设计、涉铁设计与软件编程三线发展</h2>
             </div>
             <div class="ability-lead">
-                <h3>以铁路主体设计为根基，以涉铁工程设计与安全评估为专长，以软件编程与工具研发为效能引擎</h3>
-                <p>自 2018 年入职桥梁院以来，长期并行推进<b>铁路主体桥梁设计</b>、<b>涉铁工程专项设计/安全评估</b>与<b>工程软件编程研发</b>三条业务主线：贯通「前期方案—定测—初步设计—施工图—施工配合」与「涉铁安评—咨询审核—监测检测」全流程交付，并针对生产中的建模、水文、土工试验等痛点自主开发系列软件与效率插件，把工程经验沉淀为可复用、可推广的数字化工具。</p>
+                <h3>三大主线并行：铁路主体设计 · 涉铁安全评估 · 软件编程与工具研发</h3>
+                <p>以铁路主体设计为根基，以涉铁工程设计与安全评估为专长，以软件编程与自研工具为效能引擎，贯通「设计—评估—咨询—监测」全流程。</p>
                 <div class="lead-stats">
-                    <span class="lead-stat"><b>35</b>项 铁路及涉铁专项设计（台账登记）</span>
-                    <span class="lead-stat"><b>176</b>项 涉铁安评 / 咨询审核 / 监测</span>
-                    <span class="lead-stat"><b>5</b>项 自主研发软件与效率工具</span>
-                    <span class="lead-stat"><b>9</b>年 2018—2026 持续工程实践</span>
+                    <span class="lead-stat"><b>35</b>项 铁路及涉铁专项设计</span>
+                    <span class="lead-stat"><b>176</b>项 涉铁安评 / 咨询 / 监测</span>
+                    <span class="lead-stat"><b>5</b>项 自主研发软件与工具</span>
                     <span class="lead-stat"><b>1</b>项 工程建设科学技术进步奖一等奖</span>
                 </div>
             </div>
             <div class="ability-dual">
                 <div class="ability-card">
                     <h3>主线一 · 铁路主体设计</h3>
-                    <div class="ability-sub">全阶段 · 全桥型 · 兼顾现场施工配合</div>
+                    <div class="ability-sub">可研—定测—初设—施工图—施工配合</div>
                     <ul>
-                        <li><b>设计阶段完整</b>：覆盖预可研/可研、定测、初步设计、施工图与施工配合；担任南防铁路定测桥梁组长，承担成达万、龙龙、武梅、南防等高铁项目多工点设计及数量提报。</li>
-                        <li><b>桥型与构件齐全</b>：连续梁、连续刚构、T 构、斜拉桥索梁索塔、钢—混结合段、装配式桥墩、U 型槽、涵洞接长与铁路专用线；完成孔跨布置、结构与施工图设计、工程数量与概算编制。</li>
-                        <li><b>专项计算能力</b>：桥渡水文与冲刷计算、百年设计水位推算、盘扣支架与模板检算、抗震反应谱与时程分析，以及岩溶、黄土、大跨复杂工况三维有限元验算。</li>
-                        <li><b>现场服务与质量把控</b>：开展现场技术交底与营业线施工配合，针对设计变更与施工现场反复比对校核，保障图纸可实施性。</li>
+                        <li><b>全流程设计</b>：孔跨布置、结构与施工图设计、工程数量与概算编制，担任南防铁路定测桥梁组长。</li>
+                        <li><b>全桥型覆盖</b>：连续梁、连续刚构、斜拉桥、钢—混结合段、装配式桥墩、U 型槽与涵洞接长。</li>
+                        <li><b>专项计算与现场服务</b>：桥渡水文冲刷、抗震与复杂工况三维有限元验算，技术交底与营业线施工配合。</li>
                     </ul>
-                    <div class="ability-rep"><b>代表工程</b>：成达万铁路（23 座工点桥及涪江钢—混过渡段、嘉陵江斜拉桥局部分析）｜龙龙铁路武梅段（初设 10 座、施工图 7 座）｜郑济高铁 350km/h 双线全预制装配式桥墩｜温福双 56m 连续梁｜梅龙 95+160+95m 连续刚构｜晋庄铁路专用线初步设计修编｜文蒙涵洞接长专项计算</div>
+                    <div class="ability-rep"><b>代表工程</b>：成达万铁路｜龙龙铁路武梅段｜郑济高铁 350km/h 全预制装配式桥墩｜温福双 56m 连续梁｜梅龙连续刚构</div>
                 </div>
                 <div class="ability-card alt">
                     <h3>主线二 · 涉铁工程设计与安全评估</h3>
-                    <div class="ability-sub">下穿 / 上跨 / 邻近营业线 · 全流程技术闭环</div>
+                    <div class="ability-sub">下穿 / 上跨 / 邻近营业线 · 技术闭环</div>
                     <ul>
-                        <li><b>工点类型全覆盖</b>：顶管、拉管、方涵、U 槽、盾构下穿；转体连续梁、T 构、斜拉桥上跨；邻近铁路深大基坑、河道治理与堤防加固，以及长输供热、燃气、电力管网与风电集电线路穿越。</li>
-                        <li><b>计算与评估闭环</b>：前期方案对接与优缺点比选 → PLAXIS 3D / MIDAS / ABAQUS 建模计算 → 安全评估报告与专业审核 → 铁路局上会汇报 → 施工图审核 → 第三方监测方案与周月报。</li>
-                        <li><b>变形与安全控制</b>：既有线沉降与水平位移控制、地层损失模拟、监测数据反演与模型参数修正、洪水冲刷与水位校核、支护与加固方案多轮优化。</li>
-                        <li><b>项目统筹与审查</b>：作为牵头单位指导路外设计院、组织专题会议；承担自签设计复核与专审、一主二副/一主三副投标文件技术编制，并以实操带教培养新人。</li>
+                        <li><b>工点类型全覆盖</b>：顶管拉管、盾构下穿、转体梁上跨、邻近深大基坑、河道治理与长输管网穿越。</li>
+                        <li><b>计算评估闭环</b>：方案比选 → PLAXIS 3D / MIDAS / ABAQUS 建模 → 安评报告与上会 → 施工图审核 → 监测反演。</li>
+                        <li><b>变形控制与统筹</b>：既有线沉降位移控制、地层损失模拟与参数修正，牵头路外设计院及专题审查。</li>
                     </ul>
-                    <div class="ability-rep"><b>代表工程</b>：阜蒙宿铁路接轨安全评估总报告｜京雄高速跨京广高铁 K44+972（分幅转体，集团优秀工程咨询成果二等奖排序 1）｜平陆运河近黎钦铁路五处节点｜天津轨道交通 Z2 线涉铁节点｜昌平 6 处河道综合治理｜北三环西路 23 号邻近京包客专｜沙河电厂长输供热管网｜G25 长深高速 5 处涉铁工程</div>
+                    <div class="ability-rep"><b>代表工程</b>：阜蒙宿铁路接轨安评总报告｜京雄高速跨京广高铁 K44+972｜平陆运河近黎钦铁路｜天津轨道交通 Z2 线｜G25 长深高速涉铁工程</div>
                 </div>
                 <div class="ability-card code">
                     <h3>主线三 · 软件编程与工程工具研发</h3>
-                    <div class="ability-sub">立足工程痛点 · 数值内核与前后处理 · AI 辅助开发</div>
+                    <div class="ability-sub">工程痛点驱动 · 数值内核 · AI 辅助开发</div>
                     <ul>
-                        <li><b>岩土有限元软件自主研发</b>：基于开源数值内核 SVL 对标 PLAXIS 3D，自主开发 <b>PLOS 3D</b>（建模、材料、计算、后处理一体化，支持 VTK 导出至 ParaView）；基于 OpenSees 二次开发 <b>OpenSeesDesigner</b> 建模前端，已完成打包可直接安装使用。</li>
-                        <li><b>专业试验与生产计算平台</b>：开发 <b>PLOS Lab v6.0</b>（22 种土工试验、25 种本构，Numba JIT + 多进程并行加速 10~100 倍，一键生成 PDF/Word/Excel 报告与参数反演标定）；针对生产痛点编制<b>桥渡水文计算软件</b>，集成四大院水文算法、百年设计水位推算、涵洞孔径推荐与多年径流计算，已在桥梁院科研平台使用。</li>
-                        <li><b>参数化建模与效率插件</b>：自 2021 年起形成 PLAXIS 命令流模板化建模方法并编写 DXF 转 PLAXIS 直线命令小插件；2026 年开发 <b>PLAXIS 模型导入小插件</b>，批量导入几何、地层与荷载，显著缩短复杂基坑与涉铁工程三维建模周期。</li>
-                        <li><b>编程技术栈与交付闭环</b>：熟练运用 Python、MATLAB、Numba、VTK / ParaView，借助 Trae / WorkBuddy 等 AI 编程工具，完成需求拆解、架构设计、数值实现、界面开发、性能优化与打包交付；研发成果反哺生产与科研课题，并多次开展院内及行业有限元技术培训。</li>
+                        <li><b>岩土有限元软件</b>：基于开源内核 SVL 自研 <b>PLOS 3D</b>；基于 OpenSees 二次开发 <b>OpenSeesDesigner</b>。</li>
+                        <li><b>专业计算平台</b>：<b>PLOS Lab v6.0</b>（22 种土工试验、25 种本构，并行加速 10~100 倍）；<b>桥渡水文计算软件</b>投入生产使用。</li>
+                        <li><b>效率插件与工具链</b>：PLAXIS 模板化建模、DXF 转 PLAXIS 与模型批量导入插件；Python / MATLAB / Numba / VTK，AI 辅助完成设计到打包交付。</li>
                     </ul>
-                    <div class="ability-rep"><b>代表成果</b>：PLOS 3D 岩土有限元分析软件｜PLOS Lab v6.0 专业岩土实验室软件｜OpenSeesDesigner｜桥渡水文计算软件｜PLAXIS 模型导入小插件｜DXF 转 PLAXIS 命令流插件｜发明专利「一种桥梁转体结构及其施工方法」（CN116427258B）</div>
+                    <div class="ability-rep"><b>代表成果</b>：PLOS 3D｜PLOS Lab v6.0｜OpenSeesDesigner｜桥渡水文计算软件｜PLAXIS 模型导入插件</div>
                 </div>
-            </div>
-            <div class="chain-box">
-                <div class="summary-title">全链条业务覆盖 · 从前期论证到交付与运维支持</div>
-                <div class="chain-grid">
-                    <div class="chain-item"><div class="chain-step">① 前期与可研</div><div class="chain-detail">涉铁节点筛查、方案比选、工程投资估算、接轨安全评估</div></div>
-                    <div class="chain-item"><div class="chain-step">② 定测与初设</div><div class="chain-detail">定测桥梁组织、孔跨与水文计算、初设图纸与工程数量</div></div>
-                    <div class="chain-item"><div class="chain-step">③ 施工图与配施</div><div class="chain-detail">施工图与专项设计、概算、技术交底与营业线施工配合</div></div>
-                    <div class="chain-item"><div class="chain-step">④ 安全评估</div><div class="chain-detail">下穿/上跨/邻近建模计算、报告编制、专审与铁路局上会</div></div>
-                    <div class="chain-item"><div class="chain-step">⑤ 咨询与审核</div><div class="chain-detail">施工图审核、安评复核、计算书审查与审查意见汇总</div></div>
-                    <div class="chain-item"><div class="chain-step">⑥ 监测与检测</div><div class="chain-detail">第三方监测方案、周报月报、既有线变形评估与仪器管理</div></div>
-                    <div class="chain-item"><div class="chain-step">⑦ 投标与统筹</div><div class="chain-detail">技术文件编制、牵头设计院协调、涉铁流程手续对接</div></div>
-                    <div class="chain-item"><div class="chain-step">⑧ 科研与软件编程</div><div class="chain-detail">科研课题结题、PLOS 3D / PLOS Lab 自主研发、桥渡水文软件与 PLAXIS 插件</div></div>
-                </div>
-            </div>
-            <div class="tool-strip">
-                <div class="summary-title">技术工具与能力佐证</div>
-                <div class="tool-line"><b>结构与分析</b>：PLAXIS 2D/3D、MIDAS Civil / GTS、ABAQUS、ANSYS、SAP2000、桥博、理正、OpenSees / FEA；兼具体验丰富的桥渡水文与岩土参数反演实践。</div>
-                <div class="tool-line"><b>编程与开发</b>：Python、MATLAB、Numba JIT、VTK / ParaView、SVL 开源数值内核、OpenSees 二次开发、Trae / WorkBuddy AI 辅助编程；具备从工程算法实现、前后处理界面到软件打包交付的完整研发能力。</div>
-                <div class="tool-line"><b>资质与荣誉</b>：工程师、检测工程师；中国施工企业管理协会工程建设科学技术进步奖一等奖、Bentley 耀杰仿真星辰奖 PLAXIS 最佳应用奖、MIDAS 磐石计划银奖、集团公司优秀工程咨询成果二等奖（排序 1），并多次承担院内及行业涉铁有限元培训。</div>
             </div>
         </section>
 
